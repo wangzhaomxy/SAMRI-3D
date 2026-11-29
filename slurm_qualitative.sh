@@ -23,22 +23,23 @@
 #
 # Submit (from any directory):
 #   S=/scratch/user/s4670484/SAMRI2/slurm_qualitative.sh
-#   CHECK_ONLY=1 sbatch --time=0-00:30:00 $S      # step 1 only
-#   sbatch $S                                     # everything
+#   sbatch --export=ALL,CHECK_ONLY=1 --time=0-00:30:00 $S      # step 1 only
+#   sbatch $S                                                  # everything
+# Another card: add e.g. --partition=gpu_cuda --gres=gpu:a100:1 to both commands.
 # If a job is cut or a step fails, submit the same command again: finished steps are
 # skipped. The results are in $OUT (below).
 #
 # Environments
 #   sam2_small, gvt_v3, selection, drawing: the default for the card (bunya_common.sh),
-#     i.e. samri-mi300 on MI300X or .../conda/samri-mi355x on MI355X.
+#     i.e. samri-mi300 on MI300X, .../conda/samri-mi355x on MI355X, samri on NVIDIA cards.
 #   Comparison models: the model's own environment in $ENV_DIR if there is one, otherwise
 #     the default. Folder names match without case, "-" or "_" (SAM-Med3D = sam_med3d =
 #     sammed3d) and may have a suffix (samed2-mi300x); one named for another card is ignored.
 #   Each is tested here first (model code + a small GPU calculation). If a model's own
 #     environment fails, the default is tried, with a [WARN]. To choose one yourself:
-#     ENV_SAMED2=/path/or/name sbatch $S   (or ENV_SAM_MED3D, ENV_MEDICAL_SAM2, ...)
+#     sbatch --export=ALL,ENV_SAMED2=/path/or/name $S   (or ENV_SAM_MED3D, ...)
 #
-# Other settings (put them before sbatch, like CHECK_ONLY)
+# Other settings (pass them with --export=ALL,NAME=value, like CHECK_ONLY)
 #   MODELS="sam_med3d medical_sam2 samed2 medsam2"   comparison models to include. medsam2
 #     and slm_sam2 also need their finished results file: SAMRI-3D must beat them too.
 #   GVT_CKPT=...   SAMRI-3D weights. Step 1 checks them against the results table, because
@@ -342,7 +343,7 @@ if [ "$CHECK_ONLY" = 1 ] || [ "$(cat "$RERUN_DONE" 2>/dev/null)" != "$KEY" ]; th
     die "these weights or this card do not match the results table"; }
 fi
 if [ "$CHECK_ONLY" = 1 ]; then
-  echo; echo "CHECK PASSED. Submit without CHECK_ONLY to run everything."
+  echo; echo "CHECK PASSED. Submit without CHECK_ONLY to run everything on this card."
   exit 0
 fi
 

@@ -4,7 +4,8 @@
 # Card -> env (one row of the Bunya combination table):
 #   mi300x, mi210 -> samri-mi300                                  (torch 2.7.0+rocm6.3)
 #   mi355x        -> /scratch/user/s4670484/conda/samri-mi355x    (torch 2.13.0+rocm7.2, path-based)
-#   h100          -> samri                                        (torch 2.10.0+cu128)
+#   h100, a100, l40, l40s, any other NVIDIA card
+#                 -> samri                                        (torch 2.10.0+cu128)
 #   no GPU        -> samri-mi300
 # Override with --export=ALL,ENV=<env-name-or-path>.
 
@@ -14,14 +15,15 @@ module load anaconda3/2023.09-0
 source "$EBROOTANACONDA3/etc/profile.d/conda.sh"
 
 CARD=$(scontrol show job "${SLURM_JOB_ID:-0}" 2>/dev/null \
-       | grep -oiE 'gpu:(mi300x|mi355x|mi210|h100)' | head -1 | cut -d: -f2 | tr 'A-Z' 'a-z')
+       | grep -oiE 'gpu:(mi300x|mi355x|mi210|h100|a100|l40s|l40)' | head -1 | cut -d: -f2 | tr 'A-Z' 'a-z')
 CARD=${CARD:-none}
 if [ -z "${ENV:-}" ]; then
   case "$CARD" in
     mi300x|mi210) ENV=samri-mi300 ;;
     mi355x)       ENV=/scratch/user/s4670484/conda/samri-mi355x ;;
-    h100)         ENV=samri ;;
-    *)            ENV=samri-mi300 ;;
+    h100|a100|l40|l40s) ENV=samri ;;
+    *)  # card not named by Slurm (e.g. an interactive session): look at the hardware
+        if nvidia-smi -L 2>/dev/null | grep -q '^GPU'; then ENV=samri; else ENV=samri-mi300; fi ;;
   esac
 fi
 conda activate "$ENV" || { echo "[ERROR] conda activate $ENV failed"; exit 1; }
