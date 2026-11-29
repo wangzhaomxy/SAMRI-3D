@@ -48,8 +48,8 @@ python qualitative_study.py \
 --models sam2_small baseline gvt_v1 gvt_v2 gvt_v3 sam_med3d medical_sam2 samed2
 
 The SAMRI-3D checkpoint defaults point at /scratch/.../Model_save/samri2/ (samri2_2dloss.pth,
-samri2_GVT_v1.pth, samri2_GVT_v2.pth, samri2_GVT_v3.pth) and the SAM2-Small init ckpt at
-pretrained_ckpt/ — verify they exist before trusting figures, and override with
+samri2_GVT_v1.pth, samri2_GVT_v2.pth) and /scratch/.../pretrained_ckpt/ (samri2_GVT_v3.pth
+and the SAM2-Small init ckpt) — verify they exist before trusting figures, and override with
 --sam2-small-ckpt / --baseline-ckpt / --gvt-v1-ckpt / etc. and --weights-dir
 (for sam_med3d / medical_sam2 / samed2) if they don't match your run.
 
@@ -191,7 +191,7 @@ DEFAULT_SAM2_SMALL_CKPT = "/scratch/user/s4670484/pretrained_ckpt/sam2.1_hiera_s
 DEFAULT_BASELINE_CKPT = "/scratch/user/s4670484/Model_save/samri2/samri2_2dloss.pth"
 DEFAULT_GVT_V1_CKPT = "/scratch/user/s4670484/Model_save/samri2/samri2_GVT_v1.pth"
 DEFAULT_GVT_V2_CKPT = "/scratch/user/s4670484/Model_save/samri2/samri2_GVT_v2.pth"
-DEFAULT_GVT_V3_CKPT = "/scratch/user/s4670484/Model_save/samri2/samri2_GVT_v3.pth"
+DEFAULT_GVT_V3_CKPT = "/scratch/user/s4670484/pretrained_ckpt/samri2_GVT_v3.pth"
 DEFAULT_COMPARISON_WEIGHTS_DIR = "/scratch/user/s4670484/comparison_ckpt/"
 DEFAULT_COMPARISON_DIR = str(_THIS_DIR / "comparison")
 

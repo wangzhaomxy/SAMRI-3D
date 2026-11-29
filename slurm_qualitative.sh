@@ -41,15 +41,15 @@
 # Other settings (put them before sbatch, like CHECK_ONLY)
 #   MODELS="sam_med3d medical_sam2 samed2 medsam2"   comparison models to include. medsam2
 #     and slm_sam2 also need their finished results file: SAMRI-3D must beat them too.
-#   GVT_CKPT=...   SAMRI-3D weights. The default matches the results table; the earlier
-#     figure's samri2_GVT_v3.pth does not.
+#   GVT_CKPT=...   SAMRI-3D weights. Step 1 checks them against the results table, because
+#     the June figure's Model_save/samri2/samri2_GVT_v3.pth gave different scores.
 
 set -uo pipefail
 BASE=${BASE:-/scratch/user/s4670484}
 export CODE_ROOT=${CODE_ROOT:-$BASE/SAMRI2}
 ENV_DIR=${ENV_DIR:-$BASE/conda}
 OUT=${OUT:-$BASE/SAMRI-3D_qualitative/qualitative_100_ep48}
-GVT_CKPT=${GVT_CKPT:-$BASE/Model_save/samri2/samri3d_gvt_tsdf.pth}
+GVT_CKPT=${GVT_CKPT:-$BASE/pretrained_ckpt/samri2_GVT_v3.pth}
 SAM2_CKPT=${SAM2_CKPT:-$BASE/pretrained_ckpt/sam2.1_hiera_small.pt}
 WEIGHTS=${WEIGHTS:-$BASE/comparison_ckpt}
 SLM_CKPT=${SLM_CKPT:-$BASE/Model_save/slm_sam2_samri3d/checkpoints/checkpoint.pt}
@@ -297,7 +297,7 @@ choose_env() {
 step "1/5 check files, environments and weights"
 gpu_preflight hydra iopath SimpleITK skimage scipy matplotlib || exit 1
 require_paths "$CAND" "$CODE_ROOT/select_qualitative_samples.py" "$SAM2_CKPT" || exit 1
-[ -f "$GVT_CKPT" ] || die "SAMRI-3D weights not found: $GVT_CKPT (copy samri3d_gvt_tsdf.pth from the Mac, or set GVT_CKPT)"
+[ -f "$GVT_CKPT" ] || die "SAMRI-3D weights not found: $GVT_CKPT (set GVT_CKPT to the right file)"
 grep -q -- '--crop-mode' "$CODE_ROOT/qualitative_study.py" || die "qualitative_study.py in $CODE_ROOT is out of date (run git pull)"
 
 RESULTS=()       # extra scores that SAMRI-3D must also beat
@@ -332,7 +332,8 @@ RERUN_DONE=$OUT/.rerun_done
 FINAL_DONE=$OUT/.select_done
 
 if [ "$CHECK_ONLY" = 1 ] || [ "$(cat "$RERUN_DONE" 2>/dev/null)" != "$KEY" ]; then
-  echo; echo "Weights check on single-label scans (tolerance 0.01 against the results table):"
+  echo; echo "SAMRI-3D weights: $GVT_CKPT"
+  echo "Weights check on single-label scans (tolerance 0.01 against the results table):"
   python "$HELPER" checklist "$CAND" "$WORK/check.json" || exit 1
   study --samples-json "$WORK/check.json" --output-dir "$WORK/check" --models sam2_small gvt_v3 \
     > "$WORK/check.log" 2>&1 || { tail -n 20 "$WORK/check.log"; die "the weights check crashed"; }
