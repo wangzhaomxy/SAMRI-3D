@@ -1,0 +1,4712 @@
+{
+  "best": [
+    {
+      "dataset": "ACDC",
+      "area": "Cardiac",
+      "label": "Myocardium",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient125_frame07_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient125_frame07_gt_1.nii.gz",
+      "cut_idx": 4,
+      "cut_axis": 2,
+      "voxel_pct": 0.0083,
+      "dice": {
+        "sam2_small": 0.767,
+        "baseline": 0.822,
+        "gvt_v1": 0.825,
+        "gvt_v2": 0.811,
+        "gvt_v3": 0.836,
+        "sam_med3d": 0.33,
+        "medical_sam2": 0.671,
+        "samed2": 0.816
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "ACDC",
+      "area": "Cardiac",
+      "label": "Right Ventricle",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient129_frame08_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient129_frame08_gt_1.nii.gz",
+      "cut_idx": 6,
+      "cut_axis": 2,
+      "voxel_pct": 0.01,
+      "dice": {
+        "sam2_small": 0.861,
+        "baseline": 0.838,
+        "gvt_v1": 0.861,
+        "gvt_v2": 0.85,
+        "gvt_v3": 0.881,
+        "sam_med3d": 0.527,
+        "medical_sam2": 0.765,
+        "samed2": 0.804
+      },
+      "label_id": 3,
+      "existing": true
+    },
+    {
+      "dataset": "ACDC",
+      "area": "Cardiac",
+      "label": "Myocardium",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient141_frame11_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient141_frame11_gt_1.nii.gz",
+      "cut_idx": 3,
+      "cut_axis": 2,
+      "voxel_pct": 0.0156,
+      "dice": {
+        "sam2_small": 0.803,
+        "baseline": 0.836,
+        "gvt_v1": 0.829,
+        "gvt_v2": 0.84,
+        "gvt_v3": 0.868,
+        "sam_med3d": 0.513,
+        "medical_sam2": 0.822,
+        "samed2": 0.84
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Liver",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0522_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0522_mod1_gt_.nii.gz",
+      "cut_idx": 48,
+      "cut_axis": 0,
+      "voxel_pct": 0.0307,
+      "dice": {
+        "sam2_small": 0.871,
+        "baseline": 0.946,
+        "gvt_v1": 0.945,
+        "gvt_v2": 0.862,
+        "gvt_v3": 0.95,
+        "sam_med3d": 0.006,
+        "medical_sam2": 0.579,
+        "samed2": 0.771
+      },
+      "label_id": 6,
+      "existing": true
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Spleen",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0522_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0522_mod1_gt_.nii.gz",
+      "cut_idx": 50,
+      "cut_axis": 0,
+      "voxel_pct": 0.0058,
+      "dice": {
+        "sam2_small": 0.54,
+        "baseline": 0.937,
+        "gvt_v1": 0.937,
+        "gvt_v2": 0.854,
+        "gvt_v3": 0.942,
+        "sam_med3d": 0.366,
+        "medical_sam2": 0.553,
+        "samed2": 0.679
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Inferior Vena Cava",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0538_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0538_mod1_gt_.nii.gz",
+      "cut_idx": 59,
+      "cut_axis": 0,
+      "voxel_pct": 0.0015,
+      "dice": {
+        "sam2_small": 0.599,
+        "baseline": 0.809,
+        "gvt_v1": 0.812,
+        "gvt_v2": 0.554,
+        "gvt_v3": 0.822,
+        "sam_med3d": 0.268,
+        "medical_sam2": 0.238,
+        "samed2": 0.782
+      },
+      "label_id": 9,
+      "existing": true
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Right Kidney",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0538_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0538_mod1_gt_.nii.gz",
+      "cut_idx": 25,
+      "cut_axis": 0,
+      "voxel_pct": 0.0041,
+      "dice": {
+        "sam2_small": 0.0,
+        "baseline": 0.888,
+        "gvt_v1": 0.007,
+        "gvt_v2": 0.909,
+        "gvt_v3": 0.915,
+        "sam_med3d": 0.812,
+        "medical_sam2": 0.778,
+        "samed2": 0.895
+      },
+      "label_id": 2,
+      "existing": true
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Pancreas",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0561_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0561_mod1_gt_.nii.gz",
+      "cut_idx": 36,
+      "cut_axis": 0,
+      "voxel_pct": 0.0028,
+      "dice": {
+        "sam2_small": 0.635,
+        "baseline": 0.723,
+        "gvt_v1": 0.594,
+        "gvt_v2": 0.723,
+        "gvt_v3": 0.759,
+        "sam_med3d": 0.058,
+        "medical_sam2": 0.486,
+        "samed2": 0.664
+      },
+      "label_id": 10,
+      "existing": true
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Right Kidney",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0582_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0582_mod1_gt_.nii.gz",
+      "cut_idx": 14,
+      "cut_axis": 1,
+      "voxel_pct": 0.0053,
+      "dice": {
+        "sam2_small": 0.002,
+        "baseline": 0.892,
+        "gvt_v1": 0.005,
+        "gvt_v2": 0.892,
+        "gvt_v3": 0.895,
+        "sam_med3d": 0.854,
+        "medical_sam2": 0.89,
+        "samed2": 0.837
+      },
+      "label_id": 2,
+      "existing": true
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Inferior Vena Cava",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0591_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0591_mod1_gt_.nii.gz",
+      "cut_idx": 56,
+      "cut_axis": 0,
+      "voxel_pct": 0.0023,
+      "dice": {
+        "sam2_small": 0.696,
+        "baseline": 0.789,
+        "gvt_v1": 0.775,
+        "gvt_v2": 0.781,
+        "gvt_v3": 0.794,
+        "sam_med3d": 0.424,
+        "medical_sam2": 0.27,
+        "samed2": 0.743
+      },
+      "label_id": 9,
+      "existing": true
+    },
+    {
+      "dataset": "BraTS_T1",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-01084-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-01084-000_mod1_gt_.nii.gz",
+      "cut_idx": 21,
+      "cut_axis": 0,
+      "voxel_pct": 0.0145,
+      "dice": {
+        "sam2_small": 0.653,
+        "baseline": 0.711,
+        "gvt_v1": 0.74,
+        "gvt_v2": 0.753,
+        "gvt_v3": 0.792,
+        "sam_med3d": 0.386,
+        "medical_sam2": 0.619,
+        "samed2": 0.712
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "CervicalCancer",
+      "area": "Pelvis/Gyn",
+      "label": "Cervix Cancer",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/CervicalCancer/testing/MR_CervicalCancer_CCTH-A11_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/CervicalCancer/testing/MR_CervicalCancer_CCTH-A11_mod1_gt_.nii.gz",
+      "cut_idx": 2,
+      "cut_axis": 0,
+      "voxel_pct": 0.0038,
+      "dice": {
+        "sam2_small": 0.669,
+        "baseline": 0.744,
+        "gvt_v1": 0.752,
+        "gvt_v2": 0.727,
+        "gvt_v3": 0.76,
+        "sam_med3d": 0.554,
+        "medical_sam2": 0.53,
+        "samed2": 0.68
+      },
+      "label_id": 2,
+      "existing": true
+    },
+    {
+      "dataset": "HipMRI",
+      "area": "Knee/MSK",
+      "label": "Rectum",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/O025_Week0_LFOV_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/O025_Week0_LFOV_gt_1.nii.gz",
+      "cut_idx": 63,
+      "cut_axis": 0,
+      "voxel_pct": 0.0016,
+      "dice": {
+        "sam2_small": 0.556,
+        "baseline": 0.65,
+        "gvt_v1": 0.625,
+        "gvt_v2": 0.743,
+        "gvt_v3": 0.859,
+        "sam_med3d": 0.292,
+        "medical_sam2": 0.226,
+        "samed2": 0.731
+      },
+      "label_id": 4,
+      "existing": true
+    },
+    {
+      "dataset": "ISLES2022_DWI",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0195_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0195_mod1_gt_.nii.gz",
+      "cut_idx": 13,
+      "cut_axis": 0,
+      "voxel_pct": 0.0008,
+      "dice": {
+        "sam2_small": 0.429,
+        "baseline": 0.793,
+        "gvt_v1": 0.727,
+        "gvt_v2": 0.789,
+        "gvt_v3": 0.828,
+        "sam_med3d": 0.098,
+        "medical_sam2": 0.514,
+        "samed2": 0.627
+      },
+      "label_id": 24,
+      "existing": true
+    },
+    {
+      "dataset": "MSD_BrainTumour",
+      "area": "Brain",
+      "label": "Edema",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_361_img_T2w.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_361_gt_T2w.nii.gz",
+      "cut_idx": 76,
+      "cut_axis": 2,
+      "voxel_pct": 0.0096,
+      "dice": {
+        "sam2_small": 0.677,
+        "baseline": 0.643,
+        "gvt_v1": 0.647,
+        "gvt_v2": 0.598,
+        "gvt_v3": 0.839,
+        "sam_med3d": 0.76,
+        "medical_sam2": 0.411,
+        "samed2": 0.611
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "MSD_Heart",
+      "area": "Cardiac",
+      "label": "Heart",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Heart/testing/la_024_img_MRI.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Heart/testing/la_024_gt_MRI.nii.gz",
+      "cut_idx": 59,
+      "cut_axis": 2,
+      "voxel_pct": 0.0038,
+      "dice": {
+        "sam2_small": 0.48,
+        "baseline": 0.86,
+        "gvt_v1": 0.826,
+        "gvt_v2": 0.864,
+        "gvt_v3": 0.901,
+        "sam_med3d": 0.7,
+        "medical_sam2": 0.857,
+        "samed2": 0.814
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "MSD_Hippocampus",
+      "area": "Brain",
+      "label": "Posterior Hippocampus",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_125_img_MRI.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_125_gt_MRI.nii.gz",
+      "cut_idx": 23,
+      "cut_axis": 2,
+      "voxel_pct": 0.0152,
+      "dice": {
+        "sam2_small": 0.415,
+        "baseline": 0.548,
+        "gvt_v1": 0.52,
+        "gvt_v2": 0.729,
+        "gvt_v3": 0.776,
+        "sam_med3d": 0.111,
+        "medical_sam2": 0.117,
+        "samed2": 0.726
+      },
+      "label_id": 2,
+      "existing": true
+    },
+    {
+      "dataset": "MSD_Prostate",
+      "area": "Prostate",
+      "label": "Prostate Peripheral Zone",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Prostate/testing/prostate_18_img_T2.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Prostate/testing/prostate_18_gt_T2.nii.gz",
+      "cut_idx": 9,
+      "cut_axis": 2,
+      "voxel_pct": 0.0383,
+      "dice": {
+        "sam2_small": 0.891,
+        "baseline": 0.924,
+        "gvt_v1": 0.897,
+        "gvt_v2": 0.903,
+        "gvt_v3": 0.925,
+        "sam_med3d": 0.408,
+        "medical_sam2": 0.845,
+        "samed2": 0.877
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "MSK_FLASH",
+      "area": "Knee/MSK",
+      "label": "Bone(Femur)",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/405_Anon4_FLASH_3d_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/405_Anon4_FLASH_3d_gt_1.nii.gz",
+      "cut_idx": 128,
+      "cut_axis": 1,
+      "voxel_pct": 0.0686,
+      "dice": {
+        "sam2_small": 0.045,
+        "baseline": 0.316,
+        "gvt_v1": 0.275,
+        "gvt_v2": 0.86,
+        "gvt_v3": 0.908,
+        "sam_med3d": 0.565,
+        "medical_sam2": 0.712,
+        "samed2": 0.802
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "MSK_FLASH",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Tibia)",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/405_Anon4_FLASH_3d_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/405_Anon4_FLASH_3d_gt_1.nii.gz",
+      "cut_idx": 92,
+      "cut_axis": 1,
+      "voxel_pct": 0.0008,
+      "dice": {
+        "sam2_small": 0.627,
+        "baseline": 0.493,
+        "gvt_v1": 0.722,
+        "gvt_v2": 0.718,
+        "gvt_v3": 0.752,
+        "sam_med3d": 0.307,
+        "medical_sam2": 0.033,
+        "samed2": 0.551
+      },
+      "label_id": 4,
+      "existing": true
+    },
+    {
+      "dataset": "MSK_PD",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Tibia)",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2704_Anon27_PD_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2704_Anon27_PD_gt_1.nii.gz",
+      "cut_idx": 144,
+      "cut_axis": 0,
+      "voxel_pct": 0.0007,
+      "dice": {
+        "sam2_small": 0.384,
+        "baseline": 0.776,
+        "gvt_v1": 0.588,
+        "gvt_v2": 0.779,
+        "gvt_v3": 0.781,
+        "sam_med3d": 0.314,
+        "medical_sam2": 0.391,
+        "samed2": 0.475
+      },
+      "label_id": 4,
+      "existing": true
+    },
+    {
+      "dataset": "MSK_shoulder",
+      "area": "Knee/MSK",
+      "label": "Humerus cartilage",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon18_20120907_001_005_t2_trufi3d_we_cor_p2_iso_highRes_HF_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon18_20120907_001_005_t2_trufi3d_we_cor_p2_iso_highRes_HF_gt_1.nii.gz",
+      "cut_idx": 71,
+      "cut_axis": 0,
+      "voxel_pct": 0.0016,
+      "dice": {
+        "sam2_small": 0.485,
+        "baseline": 0.777,
+        "gvt_v1": 0.743,
+        "gvt_v2": 0.787,
+        "gvt_v3": 0.8,
+        "sam_med3d": 0.205,
+        "medical_sam2": 0.386,
+        "samed2": 0.59
+      },
+      "label_id": 225,
+      "existing": true
+    },
+    {
+      "dataset": "OAI_imorphics_dess_sag",
+      "area": "Knee/MSK",
+      "label": "6",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9968800_V00_DESS_SAG_LEFT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9968800_V00_DESS_SAG_LEFT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 70,
+      "cut_axis": 2,
+      "voxel_pct": 0.0006,
+      "dice": {
+        "sam2_small": 0.398,
+        "baseline": 0.73,
+        "gvt_v1": 0.732,
+        "gvt_v2": 0.736,
+        "gvt_v3": 0.776,
+        "sam_med3d": 0.131,
+        "medical_sam2": 0.23,
+        "samed2": 0.478
+      },
+      "label_id": 6,
+      "existing": true
+    },
+    {
+      "dataset": "OAI_imorphics_flash_cor",
+      "area": "Knee/MSK",
+      "label": "6",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9958234_V00_FLASH_COR_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9958234_V00_FLASH_COR_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 87,
+      "cut_axis": 2,
+      "voxel_pct": 0.0011,
+      "dice": {
+        "sam2_small": 0.643,
+        "baseline": 0.698,
+        "gvt_v1": 0.769,
+        "gvt_v2": 0.759,
+        "gvt_v3": 0.777,
+        "sam_med3d": 0.375,
+        "medical_sam2": 0.559,
+        "samed2": 0.67
+      },
+      "label_id": 6,
+      "existing": true
+    },
+    {
+      "dataset": "OAI_imorphics_tse_sag",
+      "area": "Knee/MSK",
+      "label": "5",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9912946_V01_TSE_SAG_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9912946_V01_TSE_SAG_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 92,
+      "cut_axis": 2,
+      "voxel_pct": 0.0104,
+      "dice": {
+        "sam2_small": 0.872,
+        "baseline": 0.86,
+        "gvt_v1": 0.883,
+        "gvt_v2": 0.884,
+        "gvt_v3": 0.911,
+        "sam_med3d": 0.044,
+        "medical_sam2": 0.774,
+        "samed2": 0.707
+      },
+      "label_id": 5,
+      "existing": true
+    },
+    {
+      "dataset": "PROMISE",
+      "area": "Prostate",
+      "label": "Prostate",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case26_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case26_gt_1.nii.gz",
+      "cut_idx": 12,
+      "cut_axis": 0,
+      "voxel_pct": 0.0125,
+      "dice": {
+        "sam2_small": 0.719,
+        "baseline": 0.87,
+        "gvt_v1": 0.848,
+        "gvt_v2": 0.858,
+        "gvt_v3": 0.872,
+        "sam_med3d": 0.467,
+        "medical_sam2": 0.179,
+        "samed2": 0.861
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "Picai",
+      "area": "Prostate",
+      "label": "Prostate",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10254_1000258_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10254_1000258_gt_1.nii.gz",
+      "cut_idx": 14,
+      "cut_axis": 0,
+      "voxel_pct": 0.018,
+      "dice": {
+        "sam2_small": 0.812,
+        "baseline": 0.882,
+        "gvt_v1": 0.887,
+        "gvt_v2": 0.877,
+        "gvt_v3": 0.896,
+        "sam_med3d": 0.316,
+        "medical_sam2": 0.392,
+        "samed2": 0.832
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "Picai",
+      "area": "Prostate",
+      "label": "Prostate",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10261_1000265_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10261_1000265_gt_1.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 0,
+      "voxel_pct": 0.0179,
+      "dice": {
+        "sam2_small": 0.756,
+        "baseline": 0.92,
+        "gvt_v1": 0.92,
+        "gvt_v2": 0.926,
+        "gvt_v3": 0.936,
+        "sam_med3d": 0.339,
+        "medical_sam2": 0.103,
+        "samed2": 0.904
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "ProstateT2",
+      "area": "Prostate",
+      "label": "Prostate",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0193_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0193_mod1_gt_.nii.gz",
+      "cut_idx": 6,
+      "cut_axis": 0,
+      "voxel_pct": 0.0273,
+      "dice": {
+        "sam2_small": 0.816,
+        "baseline": 0.888,
+        "gvt_v1": 0.89,
+        "gvt_v2": 0.891,
+        "gvt_v3": 0.9,
+        "sam_med3d": 0.286,
+        "medical_sam2": 0.132,
+        "samed2": 0.891
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "ProstateT2",
+      "area": "Prostate",
+      "label": "Prostate",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0270_4_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0270_4_mod1_gt_.nii.gz",
+      "cut_idx": 6,
+      "cut_axis": 0,
+      "voxel_pct": 0.0269,
+      "dice": {
+        "sam2_small": 0.802,
+        "baseline": 0.877,
+        "gvt_v1": 0.852,
+        "gvt_v2": 0.89,
+        "gvt_v3": 0.911,
+        "sam_med3d": 0.466,
+        "medical_sam2": 0.824,
+        "samed2": 0.856
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "SpineMR",
+      "area": "Spine",
+      "label": "Vertebrae",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case190_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case190_mod1_gt_.nii.gz",
+      "cut_idx": 6,
+      "cut_axis": 0,
+      "voxel_pct": 0.0088,
+      "dice": {
+        "sam2_small": 0.802,
+        "baseline": 0.856,
+        "gvt_v1": 0.846,
+        "gvt_v2": 0.87,
+        "gvt_v3": 0.877,
+        "sam_med3d": 0.039,
+        "medical_sam2": 0.661,
+        "samed2": 0.632
+      },
+      "label_id": 2,
+      "existing": true
+    },
+    {
+      "dataset": "SpineMR",
+      "area": "Spine",
+      "label": "Vertebrae",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case80_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case80_mod1_gt_.nii.gz",
+      "cut_idx": 8,
+      "cut_axis": 0,
+      "voxel_pct": 0.0072,
+      "dice": {
+        "sam2_small": 0.769,
+        "baseline": 0.824,
+        "gvt_v1": 0.826,
+        "gvt_v2": 0.827,
+        "gvt_v3": 0.831,
+        "sam_med3d": 0.128,
+        "medical_sam2": 0.693,
+        "samed2": 0.689
+      },
+      "label_id": 2,
+      "existing": true
+    },
+    {
+      "dataset": "WMH_FLAIR",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Amsterdam_Philips_VU_PETMR_01_164_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Amsterdam_Philips_VU_PETMR_01_164_mod1_gt_.nii.gz",
+      "cut_idx": 14,
+      "cut_axis": 0,
+      "voxel_pct": 0.0,
+      "dice": {
+        "sam2_small": 0.65,
+        "baseline": 0.597,
+        "gvt_v1": 0.694,
+        "gvt_v2": 0.479,
+        "gvt_v3": 0.8,
+        "sam_med3d": 0.018,
+        "medical_sam2": 0.364,
+        "samed2": 0.0
+      },
+      "label_id": 14,
+      "existing": true
+    },
+    {
+      "dataset": "WMH_T1",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Utrecht_2_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Utrecht_2_mod1_gt_.nii.gz",
+      "cut_idx": 15,
+      "cut_axis": 0,
+      "voxel_pct": 0.0,
+      "dice": {
+        "sam2_small": 0.03,
+        "baseline": 0.491,
+        "gvt_v1": 0.086,
+        "gvt_v2": 0.525,
+        "gvt_v3": 0.848,
+        "sam_med3d": 0.006,
+        "medical_sam2": 0.562,
+        "samed2": 0.404
+      },
+      "label_id": 97,
+      "existing": true
+    },
+    {
+      "dataset": "ZIB_OAI",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Tibia)",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9064927_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9064927_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_gt_1.nii.gz",
+      "cut_idx": 61,
+      "cut_axis": 2,
+      "voxel_pct": 0.002,
+      "dice": {
+        "sam2_small": 0.498,
+        "baseline": 0.732,
+        "gvt_v1": 0.704,
+        "gvt_v2": 0.747,
+        "gvt_v3": 0.768,
+        "sam_med3d": 0.107,
+        "medical_sam2": 0.298,
+        "samed2": 0.52
+      },
+      "label_id": 4,
+      "existing": true
+    },
+    {
+      "dataset": "ZIB_OAI",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Tibia)",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9277154_00m_0.E.1_0.2.4__RAS_R_SAG_3D_DESS_WE_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9277154_00m_0.E.1_0.2.4__RAS_R_SAG_3D_DESS_WE_gt_1.nii.gz",
+      "cut_idx": 113,
+      "cut_axis": 2,
+      "voxel_pct": 0.0025,
+      "dice": {
+        "sam2_small": 0.332,
+        "baseline": 0.624,
+        "gvt_v1": 0.651,
+        "gvt_v2": 0.64,
+        "gvt_v3": 0.765,
+        "sam_med3d": 0.332,
+        "medical_sam2": 0.516,
+        "samed2": 0.526
+      },
+      "label_id": 4,
+      "existing": true
+    },
+    {
+      "dataset": "crossmoda",
+      "area": "Head/Neck",
+      "label": "Vestibular Schwannoma",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_etz_65_ceT1_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_etz_65_ceT1_mod1_gt_.nii.gz",
+      "cut_idx": 3,
+      "cut_axis": 0,
+      "voxel_pct": 0.0005,
+      "dice": {
+        "sam2_small": 0.296,
+        "baseline": 0.625,
+        "gvt_v1": 0.784,
+        "gvt_v2": 0.809,
+        "gvt_v3": 0.811,
+        "sam_med3d": 0.187,
+        "medical_sam2": 0.723,
+        "samed2": 0.726
+      },
+      "label_id": 2,
+      "existing": true
+    },
+    {
+      "dataset": "crossmoda",
+      "area": "Head/Neck",
+      "label": "Vestibular Schwannoma",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ldn_14_ceT1_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ldn_14_ceT1_mod1_gt_.nii.gz",
+      "cut_idx": 4,
+      "cut_axis": 0,
+      "voxel_pct": 0.0004,
+      "dice": {
+        "sam2_small": 0.45,
+        "baseline": 0.841,
+        "gvt_v1": 0.843,
+        "gvt_v2": 0.814,
+        "gvt_v3": 0.857,
+        "sam_med3d": 0.504,
+        "medical_sam2": 0.751,
+        "samed2": 0.785
+      },
+      "label_id": 2,
+      "existing": true
+    },
+    {
+      "dataset": "crossmoda",
+      "area": "Head/Neck",
+      "label": "Vestibular Schwannoma",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ukm_12_ceT1_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ukm_12_ceT1_mod1_gt_.nii.gz",
+      "cut_idx": 9,
+      "cut_axis": 0,
+      "voxel_pct": 0.0131,
+      "dice": {
+        "sam2_small": 0.322,
+        "baseline": 0.69,
+        "gvt_v1": 0.656,
+        "gvt_v2": 0.695,
+        "gvt_v3": 0.785,
+        "sam_med3d": 0.259,
+        "medical_sam2": 0.641,
+        "samed2": 0.703
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "MSK_PD",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2704_Anon27_PD_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2704_Anon27_PD_gt_1.nii.gz",
+      "cut_idx": 145,
+      "cut_axis": 0,
+      "voxel_pct": 0.00302819642639033,
+      "dice": {
+        "sam2_small": 0.16143039872971066,
+        "sam_med3d": 0.0084994304088937,
+        "medical_sam2": 0.05805433516163823,
+        "samed2": 0.07440072325120675,
+        "gvt_v3": 0.7972566957356964
+      }
+    },
+    {
+      "dataset": "MSK_FLASH",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/705_Anon7_FLASH_3d_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/705_Anon7_FLASH_3d_gt_1.nii.gz",
+      "cut_idx": 225,
+      "cut_axis": 1,
+      "voxel_pct": 0.002641303035709135,
+      "dice": {
+        "sam2_small": 0.10791347798653199,
+        "sam_med3d": 0.0017977272942311876,
+        "medical_sam2": 0.01743935220522351,
+        "samed2": 0.20516364334389098,
+        "gvt_v3": 0.7338884664601918
+      }
+    },
+    {
+      "dataset": "WMH_FLAIR",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Singapore_59_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Singapore_59_mod1_gt_.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 0,
+      "voxel_pct": 0.0030254495554956897,
+      "dice": {
+        "sam2_small": 0.3419759825327511,
+        "sam_med3d": 0.09957610789980732,
+        "medical_sam2": 0.07562668177311996,
+        "samed2": 0.32255685310387217,
+        "gvt_v3": 0.8239054010866091
+      }
+    },
+    {
+      "dataset": "ISLES2022_ADC",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 34,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0191_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0191_mod1_gt_.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 0,
+      "voxel_pct": 6.975446428571428e-05,
+      "dice": {
+        "sam2_small": 0.014914601876353139,
+        "sam_med3d": 0.013750954927425516,
+        "medical_sam2": 0.2608695652173913,
+        "samed2": 0.3116883116883117,
+        "gvt_v3": 0.72
+      }
+    },
+    {
+      "dataset": "totalseg_mr",
+      "area": "Whole body",
+      "label": "Total body MRI",
+      "label_id": 10,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0024_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0024_mod1_gt_.nii.gz",
+      "cut_idx": 25,
+      "cut_axis": 0,
+      "voxel_pct": 0.0036942408635066105,
+      "dice": {
+        "sam2_small": 0.08959095402088986,
+        "sam_med3d": 0.0648730691081789,
+        "medical_sam2": 0.1192663252932195,
+        "samed2": 0.42278128680012844,
+        "gvt_v3": 0.8281438571083756
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_dess_sag",
+      "area": "Knee/MSK",
+      "label": "6",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9993846_V01_DESS_SAG_LEFT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9993846_V01_DESS_SAG_LEFT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 89,
+      "cut_axis": 2,
+      "voxel_pct": 0.00120697021484375,
+      "dice": {
+        "sam2_small": 0.2629994209612044,
+        "sam_med3d": 0.23928912374762543,
+        "medical_sam2": 0.3264964194027834,
+        "samed2": 0.3947059809013235,
+        "gvt_v3": 0.7947975077881619
+      }
+    },
+    {
+      "dataset": "ZIB_OAI",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9884591_00m_0.E.1_0.2.4__RAS_R_SAG_3D_DESS_WE_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9884591_00m_0.E.1_0.2.4__RAS_R_SAG_3D_DESS_WE_gt_1.nii.gz",
+      "cut_idx": 115,
+      "cut_axis": 2,
+      "voxel_pct": 0.009233474731445312,
+      "dice": {
+        "sam2_small": 0.4871972590598094,
+        "sam_med3d": 0.00015852072747903176,
+        "medical_sam2": 0.0014887046774622668,
+        "samed2": 0.20492461601390938,
+        "gvt_v3": 0.8489964549532918
+      }
+    },
+    {
+      "dataset": "BraTS_T1CE",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00483-001_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00483-001_mod1_gt_.nii.gz",
+      "cut_idx": 25,
+      "cut_axis": 0,
+      "voxel_pct": 0.0030785691214470284,
+      "dice": {
+        "sam2_small": 0.5002793571498998,
+        "sam_med3d": 0.3705934983596779,
+        "medical_sam2": 0.5181519318463007,
+        "samed2": 0.26506270796007164,
+        "gvt_v3": 0.86279296875
+      }
+    },
+    {
+      "dataset": "crossmoda",
+      "area": "Head/Neck",
+      "label": "Cochlea",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_etz_68_ceT1_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_etz_68_ceT1_mod1_gt_.nii.gz",
+      "cut_idx": 7,
+      "cut_axis": 0,
+      "voxel_pct": 0.00011243318256578947,
+      "dice": {
+        "sam2_small": 0.07312119160460392,
+        "sam_med3d": 0.055944055944055944,
+        "medical_sam2": 0.22889305816135083,
+        "samed2": 0.3797979797979798,
+        "gvt_v3": 0.7210884353741497
+      }
+    },
+    {
+      "dataset": "WMH_T1",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 106,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Amsterdam_GE1T5_155_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Amsterdam_GE1T5_155_mod1_gt_.nii.gz",
+      "cut_idx": 19,
+      "cut_axis": 0,
+      "voxel_pct": 4.9591064453125e-05,
+      "dice": {
+        "sam2_small": 0.01044932079414838,
+        "sam_med3d": 0.010698120971060212,
+        "medical_sam2": 0.2978723404255319,
+        "samed2": 0.39097744360902253,
+        "gvt_v3": 0.71875
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_flash_cor",
+      "area": "Knee/MSK",
+      "label": "2",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9992358_V01_FLASH_COR_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9992358_V01_FLASH_COR_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 102,
+      "cut_axis": 2,
+      "voxel_pct": 0.00492952134874132,
+      "dice": {
+        "sam2_small": 0.43865543071940155,
+        "sam_med3d": 0.01765813634641956,
+        "medical_sam2": 0.003049745489581695,
+        "samed2": 0.15721822881626005,
+        "gvt_v3": 0.7495627272461627
+      }
+    },
+    {
+      "dataset": "MSK_shoulder",
+      "area": "Knee/MSK",
+      "label": "Humerus cartilage",
+      "label_id": 225,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon34_20130520_002_007_t2_trufi3d_we_cor_p2_iso_highRes_Normal_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon34_20130520_002_007_t2_trufi3d_we_cor_p2_iso_highRes_Normal_gt_1.nii.gz",
+      "cut_idx": 69,
+      "cut_axis": 0,
+      "voxel_pct": 0.0004613037109375,
+      "dice": {
+        "sam2_small": 0.2884991908311888,
+        "sam_med3d": 0.35849198812161776,
+        "medical_sam2": 0.441008229693324,
+        "samed2": 0.38222693495010307,
+        "gvt_v3": 0.7124425920518198
+      }
+    },
+    {
+      "dataset": "OAIAKOA",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_0_reorient_akoa_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_0_reorient_akoa_gt_1.nii.gz",
+      "cut_idx": 108,
+      "cut_axis": 2,
+      "voxel_pct": 0.003652275933159722,
+      "dice": {
+        "sam2_small": 0.551916142667907,
+        "sam_med3d": 0.004037257951084052,
+        "medical_sam2": 0.007339746078787357,
+        "samed2": 0.13716237488925823,
+        "gvt_v3": 0.8054352937361159
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_tse_sag",
+      "area": "Knee/MSK",
+      "label": "6",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9954040_V00_TSE_SAG_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9954040_V00_TSE_SAG_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 63,
+      "cut_axis": 2,
+      "voxel_pct": 0.0012281629774305556,
+      "dice": {
+        "sam2_small": 0.5194802657288004,
+        "sam_med3d": 0.10238114512379873,
+        "medical_sam2": 0.513853776281522,
+        "samed2": 0.48390524904404825,
+        "gvt_v3": 0.7718573862891598
+      }
+    },
+    {
+      "dataset": "SpineMR",
+      "area": "Spine",
+      "label": "Vertebrae",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case161_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case161_mod1_gt_.nii.gz",
+      "cut_idx": 5,
+      "cut_axis": 0,
+      "voxel_pct": 0.008528538223140496,
+      "dice": {
+        "sam2_small": 0.6351333546650605,
+        "sam_med3d": 0.1541127745194991,
+        "medical_sam2": 0.007863984908988462,
+        "samed2": 0.6349014590323272,
+        "gvt_v3": 0.8689787935822845
+      }
+    },
+    {
+      "dataset": "MSD_Hippocampus",
+      "area": "Brain",
+      "label": "Posterior Hippocampus",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_093_img_MRI.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_093_gt_MRI.nii.gz",
+      "cut_idx": 12,
+      "cut_axis": 0,
+      "voxel_pct": 0.029696733359330475,
+      "dice": {
+        "sam2_small": 0.5849715230571376,
+        "sam_med3d": 0.21510692113129454,
+        "medical_sam2": 0.0,
+        "samed2": 0.5672916279933172,
+        "gvt_v3": 0.8120835184362506
+      }
+    },
+    {
+      "dataset": "MSK_T2",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/503_Anon5_T2_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/503_Anon5_T2_gt_1.nii.gz",
+      "cut_idx": 149,
+      "cut_axis": 0,
+      "voxel_pct": 0.006538751467966084,
+      "dice": {
+        "sam2_small": 0.659861707178347,
+        "sam_med3d": 0.0012010386446870956,
+        "medical_sam2": 0.024128780701169663,
+        "samed2": 0.06415947228818955,
+        "gvt_v3": 0.8852086698312162
+      }
+    },
+    {
+      "dataset": "ISLES2022_DWI",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0011_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0011_mod1_gt_.nii.gz",
+      "cut_idx": 1,
+      "cut_axis": 0,
+      "voxel_pct": 0.00040713830174927116,
+      "dice": {
+        "sam2_small": 0.6214285714285714,
+        "sam_med3d": 0.05877517468146321,
+        "medical_sam2": 0.1814595660749507,
+        "samed2": 0.6521739130434783,
+        "gvt_v3": 0.8741258741258742
+      }
+    },
+    {
+      "dataset": "HipMRI",
+      "area": "Pelvis",
+      "label": "Bladder",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/O025_Week5_LFOV_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/O025_Week5_LFOV_gt_1.nii.gz",
+      "cut_idx": 92,
+      "cut_axis": 0,
+      "voxel_pct": 0.0032912492752075195,
+      "dice": {
+        "sam2_small": 0.2349952560217917,
+        "sam_med3d": 0.5454974439638223,
+        "medical_sam2": 0.46437681551740295,
+        "samed2": 0.7027585715304013,
+        "gvt_v3": 0.9223608001989838
+      }
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Pancreas",
+      "label_id": 10,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0522_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0522_mod1_gt_.nii.gz",
+      "cut_idx": 38,
+      "cut_axis": 0,
+      "voxel_pct": 0.002148270566239316,
+      "dice": {
+        "sam2_small": 0.35487673447393236,
+        "sam_med3d": 0.29646522234891676,
+        "medical_sam2": 0.3153136081860264,
+        "samed2": 0.5721412239807584,
+        "gvt_v3": 0.78112661741136
+      }
+    },
+    {
+      "dataset": "ACDC",
+      "area": "Cardiac",
+      "label": "Left Ventricle",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient126_frame01_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient126_frame01_gt_1.nii.gz",
+      "cut_idx": 5,
+      "cut_axis": 2,
+      "voxel_pct": 0.005178976016799293,
+      "dice": {
+        "sam2_small": 0.6312199036918138,
+        "sam_med3d": 0.21920480705450857,
+        "medical_sam2": 0.4612601748567983,
+        "samed2": 0.021618771421038754,
+        "gvt_v3": 0.8254234445748784
+      }
+    },
+    {
+      "dataset": "MSD_BrainTumour",
+      "area": "Brain",
+      "label": "Edema",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_333_img_t1gd.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_333_gt_t1gd.nii.gz",
+      "cut_idx": 98,
+      "cut_axis": 2,
+      "voxel_pct": 0.003677755376344086,
+      "dice": {
+        "sam2_small": 0.5169377374801472,
+        "sam_med3d": 0.6181607152572496,
+        "medical_sam2": 0.06496760259179266,
+        "samed2": 0.588208367664561,
+        "gvt_v3": 0.8104505297576006
+      }
+    },
+    {
+      "dataset": "BraTS_T1",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-00554-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-00554-000_mod1_gt_.nii.gz",
+      "cut_idx": 21,
+      "cut_axis": 0,
+      "voxel_pct": 0.03801442307692308,
+      "dice": {
+        "sam2_small": 0.5933256948253697,
+        "sam_med3d": 0.5508503409075444,
+        "medical_sam2": 0.5707913561600637,
+        "samed2": 0.6233664094782341,
+        "gvt_v3": 0.7605092801555831
+      }
+    },
+    {
+      "dataset": "BraTS_FLAIR",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-01012-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-01012-000_mod1_gt_.nii.gz",
+      "cut_idx": 33,
+      "cut_axis": 0,
+      "voxel_pct": 0.032609089966832504,
+      "dice": {
+        "sam2_small": 0.7978121476072845,
+        "sam_med3d": 0.583784117637976,
+        "medical_sam2": 0.48243829638422475,
+        "samed2": 0.7303945468972572,
+        "gvt_v3": 0.891127700091689
+      }
+    },
+    {
+      "dataset": "Picai",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10133_1000135_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10133_1000135_gt_1.nii.gz",
+      "cut_idx": 12,
+      "cut_axis": 0,
+      "voxel_pct": 0.004893161632396557,
+      "dice": {
+        "sam2_small": 0.8198989563292548,
+        "sam_med3d": 0.08565159008286116,
+        "medical_sam2": 0.7815170153800859,
+        "samed2": 0.8355299297447102,
+        "gvt_v3": 0.9242402495335249
+      }
+    },
+    {
+      "dataset": "QIN-PROSTATE-Lesion",
+      "area": "Prostate",
+      "label": "Prostate Peripheral Zone",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/QIN-PROSTATE-Lesion/testing/MR_QIN-PROSTATE-Lesion_PCAMPMRI-00002_0_0_MR_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/QIN-PROSTATE-Lesion/testing/MR_QIN-PROSTATE-Lesion_PCAMPMRI-00002_0_0_MR_mod1_gt_.nii.gz",
+      "cut_idx": 0,
+      "cut_axis": 0,
+      "voxel_pct": 0.0013370513916015625,
+      "dice": {
+        "sam2_small": 0.7223955084217093,
+        "sam_med3d": 0.3966847670763075,
+        "medical_sam2": 0.6814720812182741,
+        "samed2": 0.618421052631579,
+        "gvt_v3": 0.8076358296622613
+      }
+    },
+    {
+      "dataset": "PROMISE",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case25_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case25_gt_1.nii.gz",
+      "cut_idx": 12,
+      "cut_axis": 0,
+      "voxel_pct": 0.01494384765625,
+      "dice": {
+        "sam2_small": 0.7073261217635802,
+        "sam_med3d": 0.33940424154120125,
+        "medical_sam2": 0.16616759118354524,
+        "samed2": 0.817355819810629,
+        "gvt_v3": 0.8956019770352018
+      }
+    },
+    {
+      "dataset": "Heart",
+      "area": "Cardiac",
+      "label": "Heart",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Heart/testing/MR_Heart_la_022_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Heart/testing/MR_Heart_la_022_mod1_gt_.nii.gz",
+      "cut_idx": 18,
+      "cut_axis": 0,
+      "voxel_pct": 0.005648235452586207,
+      "dice": {
+        "sam2_small": 0.7090657409034979,
+        "sam_med3d": 0.7176445941372698,
+        "medical_sam2": 0.8176641817536386,
+        "samed2": 0.8236524916747708,
+        "gvt_v3": 0.9012306539470272
+      }
+    },
+    {
+      "dataset": "QIN-PROSTATE-Prostate",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/QIN-PROSTATE-Prostate/testing/MR_QIN-PROSTATE-Prostate_PCAMPMRI-00010_1_1_MR_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/QIN-PROSTATE-Prostate/testing/MR_QIN-PROSTATE-Prostate_PCAMPMRI-00010_1_1_MR_mod1_gt_.nii.gz",
+      "cut_idx": 5,
+      "cut_axis": 0,
+      "voxel_pct": 0.051518758138020836,
+      "dice": {
+        "sam2_small": 0.8359918815304819,
+        "sam_med3d": 0.37535444547502317,
+        "medical_sam2": 0.7324114415609017,
+        "samed2": 0.7930976273093876,
+        "gvt_v3": 0.9122731057452124
+      }
+    },
+    {
+      "dataset": "MSD_Heart",
+      "area": "Cardiac",
+      "label": "Heart",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Heart/testing/la_029_img_MRI.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Heart/testing/la_029_gt_MRI.nii.gz",
+      "cut_idx": 50,
+      "cut_axis": 2,
+      "voxel_pct": 0.002921355361238532,
+      "dice": {
+        "sam2_small": 0.4074474409555207,
+        "sam_med3d": 0.7231747423810568,
+        "medical_sam2": 0.8023999244118295,
+        "samed2": 0.786677668115896,
+        "gvt_v3": 0.8718887153165216
+      }
+    },
+    {
+      "dataset": "ProstateT2",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0162_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0162_mod1_gt_.nii.gz",
+      "cut_idx": 9,
+      "cut_axis": 0,
+      "voxel_pct": 0.055568695068359375,
+      "dice": {
+        "sam2_small": 0.8308638461077485,
+        "sam_med3d": 0.277400431232639,
+        "medical_sam2": 0.7896443385129698,
+        "samed2": 0.8778808491464664,
+        "gvt_v3": 0.9412783404442702
+      }
+    },
+    {
+      "dataset": "ProstateADC",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0153_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0153_mod1_gt_.nii.gz",
+      "cut_idx": 7,
+      "cut_axis": 0,
+      "voxel_pct": 0.028593517485119048,
+      "dice": {
+        "sam2_small": 0.8421052631578947,
+        "sam_med3d": 0.7335528835107605,
+        "medical_sam2": 0.7835178351783518,
+        "samed2": 0.8473506200676437,
+        "gvt_v3": 0.9033757833030119
+      }
+    },
+    {
+      "dataset": "MSD_Prostate",
+      "area": "Prostate",
+      "label": "Prostate Peripheral Zone",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Prostate/testing/prostate_47_img_T2.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Prostate/testing/prostate_47_gt_T2.nii.gz",
+      "cut_idx": 5,
+      "cut_axis": 2,
+      "voxel_pct": 0.00716650390625,
+      "dice": {
+        "sam2_small": 0.1927871543631047,
+        "sam_med3d": 0.23556815880089124,
+        "medical_sam2": 0.2637813975580453,
+        "samed2": 0.46488547624644155,
+        "gvt_v3": 0.5318205529473136
+      }
+    },
+    {
+      "dataset": "WMH_FLAIR",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 7,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Utrecht_31_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Utrecht_31_mod1_gt_.nii.gz",
+      "cut_idx": 16,
+      "cut_axis": 0,
+      "voxel_pct": 0.008533333333333334,
+      "dice": {
+        "sam2_small": 0.29763076224358487,
+        "sam_med3d": 0.3067699595381427,
+        "medical_sam2": 0.0471241570805236,
+        "samed2": 0.39239594302499586,
+        "gvt_v3": 0.8271536206064655
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_dess_sag",
+      "area": "Knee/MSK",
+      "label": "2",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9912946_V01_DESS_SAG_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9912946_V01_DESS_SAG_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 115,
+      "cut_axis": 2,
+      "voxel_pct": 0.007101016574435764,
+      "dice": {
+        "sam2_small": 0.4925716664504783,
+        "sam_med3d": 0.0014730342664596235,
+        "medical_sam2": 0.01248824864833798,
+        "samed2": 0.2230454410907138,
+        "gvt_v3": 0.8452048825483417
+      }
+    },
+    {
+      "dataset": "BraTS_T1CE",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00369-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00369-000_mod1_gt_.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 0,
+      "voxel_pct": 0.0035850694444444445,
+      "dice": {
+        "sam2_small": 0.5315879868170635,
+        "sam_med3d": 0.4634250555460605,
+        "medical_sam2": 0.5502484535037014,
+        "samed2": 0.30267632707378384,
+        "gvt_v3": 0.8948425987943738
+      }
+    },
+    {
+      "dataset": "totalseg_mr",
+      "area": "Whole body",
+      "label": "Total body MRI",
+      "label_id": 10,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0012_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0012_mod1_gt_.nii.gz",
+      "cut_idx": 83,
+      "cut_axis": 0,
+      "voxel_pct": 0.0015478588285900298,
+      "dice": {
+        "sam2_small": 0.3870379497289305,
+        "sam_med3d": 0.004575462448526048,
+        "medical_sam2": 0.20064792559306094,
+        "samed2": 0.28176441245635286,
+        "gvt_v3": 0.7129440949765217
+      }
+    },
+    {
+      "dataset": "ZIB_OAI",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Tibia)",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9351700_00m_0.E.1_0.2.4__RAS_R_SAG_3D_DESS_WE_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9351700_00m_0.E.1_0.2.4__RAS_R_SAG_3D_DESS_WE_gt_1.nii.gz",
+      "cut_idx": 105,
+      "cut_axis": 2,
+      "voxel_pct": 0.0022271898057725694,
+      "dice": {
+        "sam2_small": 0.37776474313388597,
+        "sam_med3d": 0.322221307999519,
+        "medical_sam2": 0.002849381684174534,
+        "samed2": 0.4290173953925717,
+        "gvt_v3": 0.7144503432584436
+      }
+    },
+    {
+      "dataset": "WMH_T1",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 46,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Amsterdam_Philips_VU_PETMR_01_165_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Amsterdam_Philips_VU_PETMR_01_165_mod1_gt_.nii.gz",
+      "cut_idx": 15,
+      "cut_axis": 0,
+      "voxel_pct": 5.516614745586708e-05,
+      "dice": {
+        "sam2_small": 0.08352246935996369,
+        "sam_med3d": 0.020698051948051948,
+        "medical_sam2": 0.543046357615894,
+        "samed2": 0.4327485380116959,
+        "gvt_v3": 0.7980295566502463
+      }
+    },
+    {
+      "dataset": "SpineMR",
+      "area": "Spine",
+      "label": "Vertebrae",
+      "label_id": 9,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case98_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case98_mod1_gt_.nii.gz",
+      "cut_idx": 8,
+      "cut_axis": 0,
+      "voxel_pct": 0.0020380294421487605,
+      "dice": {
+        "sam2_small": 0.2233976992604766,
+        "sam_med3d": 0.2665284215662357,
+        "medical_sam2": 0.1488150071183318,
+        "samed2": 0.5299944471313164,
+        "gvt_v3": 0.7635306760453302
+      }
+    },
+    {
+      "dataset": "MSK_T2",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/1103_Anon11_T2_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/1103_Anon11_T2_gt_1.nii.gz",
+      "cut_idx": 150,
+      "cut_axis": 0,
+      "voxel_pct": 0.00730665436926461,
+      "dice": {
+        "sam2_small": 0.6573232317556923,
+        "sam_med3d": 0.23935244107315584,
+        "medical_sam2": 0.011922291593041976,
+        "samed2": 0.08156761151712683,
+        "gvt_v3": 0.8813908239091024
+      }
+    },
+    {
+      "dataset": "crossmoda",
+      "area": "Head/Neck",
+      "label": "Vestibular Schwannoma",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_etz_54_ceT1_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_etz_54_ceT1_mod1_gt_.nii.gz",
+      "cut_idx": 5,
+      "cut_axis": 0,
+      "voxel_pct": 0.0006214488636363636,
+      "dice": {
+        "sam2_small": 0.4264705882352941,
+        "sam_med3d": 0.2140468227424749,
+        "medical_sam2": 0.38205980066445183,
+        "samed2": 0.5564356435643565,
+        "gvt_v3": 0.7741203178206584
+      }
+    },
+    {
+      "dataset": "OAIAKOA",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Tibia)",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_0_reorient_akoa_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_0_reorient_akoa_gt_1.nii.gz",
+      "cut_idx": 109,
+      "cut_axis": 2,
+      "voxel_pct": 0.0015459696451822916,
+      "dice": {
+        "sam2_small": 0.3597458643011268,
+        "sam_med3d": 0.20699274688488004,
+        "medical_sam2": 0.5450968613905992,
+        "samed2": 0.5745229797639447,
+        "gvt_v3": 0.7768255717828603
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_tse_sag",
+      "area": "Knee/MSK",
+      "label": "2",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9993846_V00_TSE_SAG_LEFT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9993846_V00_TSE_SAG_LEFT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 61,
+      "cut_axis": 2,
+      "voxel_pct": 0.0055887858072916664,
+      "dice": {
+        "sam2_small": 0.5039877892300338,
+        "sam_med3d": 0.12837431902652616,
+        "medical_sam2": 0.044079436482934484,
+        "samed2": 0.10259452914304584,
+        "gvt_v3": 0.7038599747488372
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_flash_cor",
+      "area": "Knee/MSK",
+      "label": "4",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9912946_V01_FLASH_COR_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9912946_V01_FLASH_COR_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 101,
+      "cut_axis": 2,
+      "voxel_pct": 0.0018059200710720486,
+      "dice": {
+        "sam2_small": 0.5415112544823514,
+        "sam_med3d": 0.08946415188608543,
+        "medical_sam2": 0.4982220406433943,
+        "samed2": 0.4686654103135172,
+        "gvt_v3": 0.7188560106473467
+      }
+    },
+    {
+      "dataset": "HipMRI",
+      "area": "Pelvis",
+      "label": "Prostate",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/R024_Week7_LFOV_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/R024_Week7_LFOV_gt_1.nii.gz",
+      "cut_idx": 77,
+      "cut_axis": 0,
+      "voxel_pct": 0.0011006593704223633,
+      "dice": {
+        "sam2_small": 0.45261392927750943,
+        "sam_med3d": 0.7141420605174148,
+        "medical_sam2": 0.467742378844938,
+        "samed2": 0.7098910194509588,
+        "gvt_v3": 0.8876077851687608
+      }
+    },
+    {
+      "dataset": "MSD_Hippocampus",
+      "area": "Brain",
+      "label": "Anterior Hippocampus",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_039_img_MRI.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_039_gt_MRI.nii.gz",
+      "cut_idx": 14,
+      "cut_axis": 0,
+      "voxel_pct": 0.03326369393484364,
+      "dice": {
+        "sam2_small": 0.6757331066723332,
+        "sam_med3d": 0.25153677665512614,
+        "medical_sam2": 0.029793368572801536,
+        "samed2": 0.7071029529130087,
+        "gvt_v3": 0.8783585735222277
+      }
+    },
+    {
+      "dataset": "ISLES2022_DWI",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0074_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0074_mod1_gt_.nii.gz",
+      "cut_idx": 6,
+      "cut_axis": 0,
+      "voxel_pct": 0.00038452881152460986,
+      "dice": {
+        "sam2_small": 0.5221674876847291,
+        "sam_med3d": 0.01902993734045022,
+        "medical_sam2": 0.6229508196721312,
+        "samed2": 0.6519337016574586,
+        "gvt_v3": 0.8186528497409327
+      }
+    },
+    {
+      "dataset": "MSD_BrainTumour",
+      "area": "Brain",
+      "label": "Enhancing tumour",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_028_img_t1gd.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_028_gt_t1gd.nii.gz",
+      "cut_idx": 65,
+      "cut_axis": 2,
+      "voxel_pct": 0.0005887096774193549,
+      "dice": {
+        "sam2_small": 0.175463502847775,
+        "sam_med3d": 0.39326053042121684,
+        "medical_sam2": 0.09526959973536223,
+        "samed2": 0.5809468147282291,
+        "gvt_v3": 0.7304053534343512
+      }
+    },
+    {
+      "dataset": "ISLES2022_ADC",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0053_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0053_mod1_gt_.nii.gz",
+      "cut_idx": 1,
+      "cut_axis": 0,
+      "voxel_pct": 0.001248937074829932,
+      "dice": {
+        "sam2_small": 0.7368421052631579,
+        "sam_med3d": 0.02654617339734538,
+        "medical_sam2": 0.6756756756756757,
+        "samed2": 0.5526315789473685,
+        "gvt_v3": 0.8705882352941177
+      }
+    },
+    {
+      "dataset": "ACDC",
+      "area": "Cardiac",
+      "label": "Right Ventricle",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient150_frame12_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient150_frame12_gt_1.nii.gz",
+      "cut_idx": 3,
+      "cut_axis": 2,
+      "voxel_pct": 0.00360107421875,
+      "dice": {
+        "sam2_small": 0.7894899536321484,
+        "sam_med3d": 0.23213632706794413,
+        "medical_sam2": 0.7664826242286457,
+        "samed2": 0.7502921698480717,
+        "gvt_v3": 0.9167994899585591
+      }
+    },
+    {
+      "dataset": "MSK_shoulder",
+      "area": "Knee/MSK",
+      "label": "Scapula cartilage",
+      "label_id": 180,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon18_20120907_001_005_t2_trufi3d_we_cor_p2_iso_highRes_HF_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon18_20120907_001_005_t2_trufi3d_we_cor_p2_iso_highRes_HF_gt_1.nii.gz",
+      "cut_idx": 122,
+      "cut_axis": 0,
+      "voxel_pct": 0.0038129170735677082,
+      "dice": {
+        "sam2_small": 0.6521118351029309,
+        "sam_med3d": 0.02556806955147204,
+        "medical_sam2": 0.10731065395963771,
+        "samed2": 0.14842378272571569,
+        "gvt_v3": 0.7782524084662332
+      }
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Left Kidney",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0522_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0522_mod1_gt_.nii.gz",
+      "cut_idx": 26,
+      "cut_axis": 0,
+      "voxel_pct": 0.0035384949252136753,
+      "dice": {
+        "sam2_small": 0.468249826026444,
+        "sam_med3d": 0.7660176991150442,
+        "medical_sam2": 0.8047239989573517,
+        "samed2": 0.7640513416688415,
+        "gvt_v3": 0.9157126074036535
+      }
+    },
+    {
+      "dataset": "MSK_PD",
+      "area": "Knee/MSK",
+      "label": "Bone(Femur)",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2704_Anon27_PD_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2704_Anon27_PD_gt_1.nii.gz",
+      "cut_idx": 151,
+      "cut_axis": 0,
+      "voxel_pct": 0.05480706777027806,
+      "dice": {
+        "sam2_small": 0.6228825229713534,
+        "sam_med3d": 0.8489679922574065,
+        "medical_sam2": 0.7345677119325832,
+        "samed2": 0.7067439283766698,
+        "gvt_v3": 0.9567010024387379
+      }
+    },
+    {
+      "dataset": "MSK_FLASH",
+      "area": "Knee/MSK",
+      "label": "Bone(Femur)",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/705_Anon7_FLASH_3d_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/705_Anon7_FLASH_3d_gt_1.nii.gz",
+      "cut_idx": 179,
+      "cut_axis": 1,
+      "voxel_pct": 0.033053098826218104,
+      "dice": {
+        "sam2_small": 0.03705224912128273,
+        "sam_med3d": 0.8309294133263204,
+        "medical_sam2": 0.5462603643523619,
+        "samed2": 0.7893627857074953,
+        "gvt_v3": 0.9381127587184479
+      }
+    },
+    {
+      "dataset": "BraTS_T1",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-00196-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-00196-000_mod1_gt_.nii.gz",
+      "cut_idx": 30,
+      "cut_axis": 0,
+      "voxel_pct": 0.023898735489220564,
+      "dice": {
+        "sam2_small": 0.758516161525825,
+        "sam_med3d": 0.6501095399322844,
+        "medical_sam2": 0.03542126198628557,
+        "samed2": 0.7473032044276801,
+        "gvt_v3": 0.865612728641478
+      }
+    },
+    {
+      "dataset": "BraTS_FLAIR",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-01071-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-01071-000_mod1_gt_.nii.gz",
+      "cut_idx": 16,
+      "cut_axis": 0,
+      "voxel_pct": 0.02589326484018265,
+      "dice": {
+        "sam2_small": 0.4320141535561637,
+        "sam_med3d": 0.5988551600550163,
+        "medical_sam2": 0.47726502464948695,
+        "samed2": 0.7000169649673424,
+        "gvt_v3": 0.7912570120613385
+      }
+    },
+    {
+      "dataset": "Picai",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10021_1000021_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10021_1000021_gt_1.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 0,
+      "voxel_pct": 0.03013566223501462,
+      "dice": {
+        "sam2_small": 0.8601033517624502,
+        "sam_med3d": 0.23918543531914455,
+        "medical_sam2": 0.6557937656188346,
+        "samed2": 0.8587900171159871,
+        "gvt_v3": 0.9480311274940026
+      }
+    },
+    {
+      "dataset": "PROMISE",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case24_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case24_gt_1.nii.gz",
+      "cut_idx": 13,
+      "cut_axis": 0,
+      "voxel_pct": 0.007047119140625,
+      "dice": {
+        "sam2_small": 0.6457766179148753,
+        "sam_med3d": 0.3377256193809622,
+        "medical_sam2": 0.2118336025848142,
+        "samed2": 0.8062325209748302,
+        "gvt_v3": 0.8719648541288506
+      }
+    },
+    {
+      "dataset": "QIN-PROSTATE-Lesion",
+      "area": "Prostate",
+      "label": "Prostate Peripheral Zone",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/QIN-PROSTATE-Lesion/testing/MR_QIN-PROSTATE-Lesion_PCAMPMRI-00002_0_2_MR_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/QIN-PROSTATE-Lesion/testing/MR_QIN-PROSTATE-Lesion_PCAMPMRI-00002_0_2_MR_mod1_gt_.nii.gz",
+      "cut_idx": 0,
+      "cut_axis": 0,
+      "voxel_pct": 0.00061798095703125,
+      "dice": {
+        "sam2_small": 0.45255474452554745,
+        "sam_med3d": 0.11546685673556664,
+        "medical_sam2": 0.5882352941176471,
+        "samed2": 0.11627906976744186,
+        "gvt_v3": 0.6442953020134228
+      }
+    },
+    {
+      "dataset": "ProstateT2",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0237_4_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0237_4_mod1_gt_.nii.gz",
+      "cut_idx": 8,
+      "cut_axis": 0,
+      "voxel_pct": 0.03789659288194445,
+      "dice": {
+        "sam2_small": 0.8680352276966068,
+        "sam_med3d": 0.6910838731952862,
+        "medical_sam2": 0.8230758428759272,
+        "samed2": 0.8913418773408239,
+        "gvt_v3": 0.9449720631663593
+      }
+    },
+    {
+      "dataset": "ProstateADC",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0300_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0300_mod1_gt_.nii.gz",
+      "cut_idx": 4,
+      "cut_axis": 0,
+      "voxel_pct": 0.02783203125,
+      "dice": {
+        "sam2_small": 0.8992388078957554,
+        "sam_med3d": 0.7631722482818807,
+        "medical_sam2": 0.38237986270022883,
+        "samed2": 0.8840579710144928,
+        "gvt_v3": 0.9507793273174734
+      }
+    },
+    {
+      "dataset": "QIN-PROSTATE-Prostate",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/QIN-PROSTATE-Prostate/testing/MR_QIN-PROSTATE-Prostate_PCAMPMRI-00012_0_0_MR_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/QIN-PROSTATE-Prostate/testing/MR_QIN-PROSTATE-Prostate_PCAMPMRI-00012_0_0_MR_mod1_gt_.nii.gz",
+      "cut_idx": 10,
+      "cut_axis": 0,
+      "voxel_pct": 0.09268620808919271,
+      "dice": {
+        "sam2_small": 0.8725796611881858,
+        "sam_med3d": 0.1901441811313421,
+        "medical_sam2": 0.8336032957506767,
+        "samed2": 0.7854898857176799,
+        "gvt_v3": 0.9166964548962717
+      }
+    },
+    {
+      "dataset": "Heart",
+      "area": "Cardiac",
+      "label": "Heart",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Heart/testing/MR_Heart_la_009_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Heart/testing/MR_Heart_la_009_mod1_gt_.nii.gz",
+      "cut_idx": 31,
+      "cut_axis": 0,
+      "voxel_pct": 0.0058975610977564106,
+      "dice": {
+        "sam2_small": 0.7753015071029363,
+        "sam_med3d": 0.7084266464224711,
+        "medical_sam2": 0.6530170397594387,
+        "samed2": 0.8124413754565231,
+        "gvt_v3": 0.8411851366835816
+      }
+    },
+    {
+      "dataset": "WMH_FLAIR",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Singapore_85_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Singapore_85_mod1_gt_.nii.gz",
+      "cut_idx": 13,
+      "cut_axis": 0,
+      "voxel_pct": 0.00179792916041979,
+      "dice": {
+        "sam2_small": 0.43394077448747154,
+        "sam_med3d": 0.07547169811320754,
+        "medical_sam2": 0.15333333333333332,
+        "samed2": 0.22428761107139208,
+        "gvt_v3": 0.8275738585496867
+      }
+    },
+    {
+      "dataset": "BraTS_T1CE",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00478-001_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00478-001_mod1_gt_.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 0,
+      "voxel_pct": 0.0008698830409356725,
+      "dice": {
+        "sam2_small": 0.47833333333333333,
+        "sam_med3d": 0.2618713996574809,
+        "medical_sam2": 0.453781512605042,
+        "samed2": 0.484375,
+        "gvt_v3": 0.7969711310932324
+      }
+    },
+    {
+      "dataset": "totalseg_mr",
+      "area": "Whole body",
+      "label": "Total body MRI",
+      "label_id": 49,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0106_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0106_mod1_gt_.nii.gz",
+      "cut_idx": 0,
+      "cut_axis": 0,
+      "voxel_pct": 0.01966678394990809,
+      "dice": {
+        "sam2_small": 0.4135466603923414,
+        "sam_med3d": 0.2705998502815358,
+        "medical_sam2": 0.362269403607056,
+        "samed2": 0.5815418023887079,
+        "gvt_v3": 0.8788702907400375
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_dess_sag",
+      "area": "Knee/MSK",
+      "label": "4",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9993846_V00_DESS_SAG_LEFT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9993846_V00_DESS_SAG_LEFT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 58,
+      "cut_axis": 2,
+      "voxel_pct": 0.0028012593587239585,
+      "dice": {
+        "sam2_small": 0.4796374328145776,
+        "sam_med3d": 0.3085124508270893,
+        "medical_sam2": 0.4476848637150195,
+        "samed2": 0.4584819614394726,
+        "gvt_v3": 0.774465802179972
+      }
+    },
+    {
+      "dataset": "WMH_T1",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 21,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Amsterdam_GE3T_110_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Amsterdam_GE3T_110_mod1_gt_.nii.gz",
+      "cut_idx": 7,
+      "cut_axis": 0,
+      "voxel_pct": 0.0002936516608391608,
+      "dice": {
+        "sam2_small": 0.3584,
+        "sam_med3d": 0.04630294328786791,
+        "medical_sam2": 0.26666666666666666,
+        "samed2": 0.4927536231884058,
+        "gvt_v3": 0.7372262773722628
+      }
+    },
+    {
+      "dataset": "MSK_shoulder",
+      "area": "Knee/MSK",
+      "label": "Humerus cartilage",
+      "label_id": 225,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon03_20120404_001_004_t2_trufi3d_we_cor_p2_iso_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon03_20120404_001_004_t2_trufi3d_we_cor_p2_iso_gt_1.nii.gz",
+      "cut_idx": 56,
+      "cut_axis": 0,
+      "voxel_pct": 0.0007097015380859375,
+      "dice": {
+        "sam2_small": 0.22707179116032408,
+        "sam_med3d": 0.29570824377730015,
+        "medical_sam2": 0.3943504295756313,
+        "samed2": 0.4943668583499589,
+        "gvt_v3": 0.7252470355731225
+      }
+    },
+    {
+      "dataset": "SpineMR",
+      "area": "Spine",
+      "label": "Vertebrae",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case128_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case128_mod1_gt_.nii.gz",
+      "cut_idx": 4,
+      "cut_axis": 0,
+      "voxel_pct": 0.016568100040942304,
+      "dice": {
+        "sam2_small": 0.5818246852507365,
+        "sam_med3d": 0.06319596039778616,
+        "medical_sam2": 0.2531095221030598,
+        "samed2": 0.39254646308068725,
+        "gvt_v3": 0.809223433275959
+      }
+    },
+    {
+      "dataset": "MSD_Hippocampus",
+      "area": "Brain",
+      "label": "Posterior Hippocampus",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_052_img_MRI.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_052_gt_MRI.nii.gz",
+      "cut_idx": 12,
+      "cut_axis": 0,
+      "voxel_pct": 0.021408371040723982,
+      "dice": {
+        "sam2_small": 0.5525238744884038,
+        "sam_med3d": 0.17334850411619035,
+        "medical_sam2": 0.01180327868852459,
+        "samed2": 0.6086956521739131,
+        "gvt_v3": 0.8288590604026845
+      }
+    },
+    {
+      "dataset": "MSK_T2",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/3103_Anon31_T2_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/3103_Anon31_T2_gt_1.nii.gz",
+      "cut_idx": 157,
+      "cut_axis": 0,
+      "voxel_pct": 0.004631782018781588,
+      "dice": {
+        "sam2_small": 0.6519164331531057,
+        "sam_med3d": 0.008742196293256723,
+        "medical_sam2": 0.032030228120457784,
+        "samed2": 0.0954249628548634,
+        "gvt_v3": 0.8545068109361414
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_flash_cor",
+      "area": "Knee/MSK",
+      "label": "6",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9954040_V01_FLASH_COR_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9954040_V01_FLASH_COR_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 67,
+      "cut_axis": 2,
+      "voxel_pct": 0.001090791490342882,
+      "dice": {
+        "sam2_small": 0.40302942221360977,
+        "sam_med3d": 0.06753458096013018,
+        "medical_sam2": 0.620253344113934,
+        "samed2": 0.601033921110403,
+        "gvt_v3": 0.7934179363003288
+      }
+    },
+    {
+      "dataset": "ACDC",
+      "area": "Cardiac",
+      "label": "Left Ventricle",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient135_frame10_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient135_frame10_gt_1.nii.gz",
+      "cut_idx": 2,
+      "cut_axis": 2,
+      "voxel_pct": 0.00972583912037037,
+      "dice": {
+        "sam2_small": 0.662020905923345,
+        "sam_med3d": 0.3320113314447592,
+        "medical_sam2": 0.19325570845304701,
+        "samed2": 0.16577361018084394,
+        "gvt_v3": 0.8293096944549226
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_tse_sag",
+      "area": "Knee/MSK",
+      "label": "5",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9912946_V00_TSE_SAG_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9912946_V00_TSE_SAG_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 84,
+      "cut_axis": 2,
+      "voxel_pct": 0.009919399685329861,
+      "dice": {
+        "sam2_small": 0.751760993485342,
+        "sam_med3d": 0.5453873082062649,
+        "medical_sam2": 0.7111118818596621,
+        "samed2": 0.6632665678800127,
+        "gvt_v3": 0.9165542017120257
+      }
+    },
+    {
+      "dataset": "crossmoda",
+      "area": "Head/Neck",
+      "label": "Extra-meatal part of VS",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ukm_12_ceT1_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ukm_12_ceT1_mod1_gt_.nii.gz",
+      "cut_idx": 4,
+      "cut_axis": 0,
+      "voxel_pct": 0.002018229166666667,
+      "dice": {
+        "sam2_small": 0.37606837606837606,
+        "sam_med3d": 0.08604772687685072,
+        "medical_sam2": 0.37185929648241206,
+        "samed2": 0.5809379727685325,
+        "gvt_v3": 0.7440758293838863
+      }
+    },
+    {
+      "dataset": "ZIB_OAI",
+      "area": "Knee/MSK",
+      "label": "Bone(Tibia)",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9291078_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9291078_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_gt_1.nii.gz",
+      "cut_idx": 70,
+      "cut_axis": 2,
+      "voxel_pct": 0.08077223036024306,
+      "dice": {
+        "sam2_small": 0.805747572109016,
+        "sam_med3d": 0.7572116596370486,
+        "medical_sam2": 0.01510050780975484,
+        "samed2": 0.8268703083730609,
+        "gvt_v3": 0.9774401672689114
+      }
+    },
+    {
+      "dataset": "MSD_BrainTumour",
+      "area": "Brain",
+      "label": "Edema",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_408_img_FLAIR.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_408_gt_FLAIR.nii.gz",
+      "cut_idx": 88,
+      "cut_axis": 2,
+      "voxel_pct": 0.0034668458781362006,
+      "dice": {
+        "sam2_small": 0.3641885203268401,
+        "sam_med3d": 0.6870758122743682,
+        "medical_sam2": 0.33323470583361936,
+        "samed2": 0.6807330482590104,
+        "gvt_v3": 0.8362837453372953
+      }
+    },
+    {
+      "dataset": "ISLES2022_DWI",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0250_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0250_mod1_gt_.nii.gz",
+      "cut_idx": 2,
+      "cut_axis": 0,
+      "voxel_pct": 0.00209808349609375,
+      "dice": {
+        "sam2_small": 0.18672199170124482,
+        "sam_med3d": 0.1301859799713877,
+        "medical_sam2": 0.5645645645645646,
+        "samed2": 0.5859247135842881,
+        "gvt_v3": 0.7346221441124781
+      }
+    },
+    {
+      "dataset": "HipMRI",
+      "area": "Pelvis",
+      "label": "Rectum",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/M004_Week1_LFOV_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/M004_Week1_LFOV_gt_1.nii.gz",
+      "cut_idx": 48,
+      "cut_axis": 0,
+      "voxel_pct": 0.0014897584915161133,
+      "dice": {
+        "sam2_small": 0.7053266477726909,
+        "sam_med3d": 0.18970909737549557,
+        "medical_sam2": 0.2397332134292566,
+        "samed2": 0.7216504624140384,
+        "gvt_v3": 0.8631188388927286
+      }
+    },
+    {
+      "dataset": "OAIAKOA",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Patella)",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_0_reorient_akoa_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_0_reorient_akoa_gt_1.nii.gz",
+      "cut_idx": 85,
+      "cut_axis": 2,
+      "voxel_pct": 0.0010585784912109375,
+      "dice": {
+        "sam2_small": 0.35652948564418613,
+        "sam_med3d": 0.12431691940023898,
+        "medical_sam2": 0.018865681106575244,
+        "samed2": 0.6712518110209995,
+        "gvt_v3": 0.7928779727942907
+      }
+    },
+    {
+      "dataset": "BraTS_T1",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-00192-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-00192-000_mod1_gt_.nii.gz",
+      "cut_idx": 22,
+      "cut_axis": 0,
+      "voxel_pct": 0.014066445707070708,
+      "dice": {
+        "sam2_small": 0.6669484046586206,
+        "sam_med3d": 0.3545652611728519,
+        "medical_sam2": 0.6377484800874377,
+        "samed2": 0.39629436291191183,
+        "gvt_v3": 0.7723857982494468
+      }
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Left Adrenal Gland",
+      "label_id": 12,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0591_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0591_mod1_gt_.nii.gz",
+      "cut_idx": 34,
+      "cut_axis": 0,
+      "voxel_pct": 9.965945512820513e-05,
+      "dice": {
+        "sam2_small": 0.11439024390243903,
+        "sam_med3d": 0.16890080428954424,
+        "medical_sam2": 0.012821838486195843,
+        "samed2": 0.4711168164313222,
+        "gvt_v3": 0.6688206785137318
+      }
+    },
+    {
+      "dataset": "ISLES2022_ADC",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0116_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0116_mod1_gt_.nii.gz",
+      "cut_idx": 15,
+      "cut_axis": 0,
+      "voxel_pct": 0.04953705812682216,
+      "dice": {
+        "sam2_small": 0.5929233529353135,
+        "sam_med3d": 0.5587438863116354,
+        "medical_sam2": 0.2131765415347505,
+        "samed2": 0.5646178580262181,
+        "gvt_v3": 0.6858271959762888
+      }
+    },
+    {
+      "dataset": "BraTS_FLAIR",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-01068-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-01068-000_mod1_gt_.nii.gz",
+      "cut_idx": 14,
+      "cut_axis": 0,
+      "voxel_pct": 0.015043595679012346,
+      "dice": {
+        "sam2_small": 0.8139475467380558,
+        "sam_med3d": 0.6188304284085356,
+        "medical_sam2": 0.6846406448242406,
+        "samed2": 0.7866447754754743,
+        "gvt_v3": 0.901803755359519
+      }
+    },
+    {
+      "dataset": "Picai",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10214_1000218_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10214_1000218_gt_1.nii.gz",
+      "cut_idx": 13,
+      "cut_axis": 0,
+      "voxel_pct": 0.04079128689236111,
+      "dice": {
+        "sam2_small": 0.8611453566427509,
+        "sam_med3d": 0.24394931503787964,
+        "medical_sam2": 0.7551125523225025,
+        "samed2": 0.7498251322618418,
+        "gvt_v3": 0.9428277007041581
+      }
+    },
+    {
+      "dataset": "MSK_FLASH",
+      "area": "Knee/MSK",
+      "label": "Bone(Tibia)",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/405_Anon4_FLASH_3d_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/405_Anon4_FLASH_3d_gt_1.nii.gz",
+      "cut_idx": 95,
+      "cut_axis": 1,
+      "voxel_pct": 0.040626155257281533,
+      "dice": {
+        "sam2_small": 0.7098605972345867,
+        "sam_med3d": 0.870427368826314,
+        "medical_sam2": 0.7053484104446244,
+        "samed2": 0.7435116122874615,
+        "gvt_v3": 0.9462594271776443
+      }
+    },
+    {
+      "dataset": "MSK_PD",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Tibia)",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2904_Anon29_PD_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2904_Anon29_PD_gt_1.nii.gz",
+      "cut_idx": 148,
+      "cut_axis": 0,
+      "voxel_pct": 0.0007222796719023047,
+      "dice": {
+        "sam2_small": 0.39403290955234904,
+        "sam_med3d": 0.1622300088907484,
+        "medical_sam2": 0.3249659735024034,
+        "samed2": 0.5297417650782563,
+        "gvt_v3": 0.603233120126818
+      }
+    },
+    {
+      "dataset": "PROMISE",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case22_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case22_gt_1.nii.gz",
+      "cut_idx": 12,
+      "cut_axis": 0,
+      "voxel_pct": 0.00930419921875,
+      "dice": {
+        "sam2_small": 0.6419695262071691,
+        "sam_med3d": 0.2833420845366238,
+        "medical_sam2": 0.4414665038223187,
+        "samed2": 0.8212244897959183,
+        "gvt_v3": 0.8852799900189224
+      }
+    },
+    {
+      "dataset": "ProstateT2",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_NCI-Prostate3T-01-0021_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_NCI-Prostate3T-01-0021_mod1_gt_.nii.gz",
+      "cut_idx": 9,
+      "cut_axis": 0,
+      "voxel_pct": 0.0424850643382353,
+      "dice": {
+        "sam2_small": 0.8971062367864694,
+        "sam_med3d": 0.2545260173371447,
+        "medical_sam2": 0.859510001183572,
+        "samed2": 0.8956129390531723,
+        "gvt_v3": 0.9438899157937974
+      }
+    },
+    {
+      "dataset": "ProstateADC",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0119_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0119_mod1_gt_.nii.gz",
+      "cut_idx": 7,
+      "cut_axis": 0,
+      "voxel_pct": 0.029176514355742297,
+      "dice": {
+        "sam2_small": 0.8615902397980648,
+        "sam_med3d": 0.7668754349338901,
+        "medical_sam2": 0.8392437211927383,
+        "samed2": 0.8849079263410728,
+        "gvt_v3": 0.925751539297356
+      }
+    },
+    {
+      "dataset": "crossmoda",
+      "area": "Head/Neck",
+      "label": "Cochlea",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ukm_23_ceT1_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ukm_23_ceT1_mod1_gt_.nii.gz",
+      "cut_idx": 2,
+      "cut_axis": 0,
+      "voxel_pct": 0.00016043526785714286,
+      "dice": {
+        "sam2_small": 0.4259634888438134,
+        "sam_med3d": 0.08627156789197299,
+        "medical_sam2": 0.4625,
+        "samed2": 0.2567287784679089,
+        "gvt_v3": 0.8037383177570093
+      }
+    },
+    {
+      "dataset": "WMH_FLAIR",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 119,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Amsterdam_Philips_VU_PETMR_01_169_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Amsterdam_Philips_VU_PETMR_01_169_mod1_gt_.nii.gz",
+      "cut_idx": 25,
+      "cut_axis": 0,
+      "voxel_pct": 3.461405330564209e-05,
+      "dice": {
+        "sam2_small": 0.18382352941176472,
+        "sam_med3d": 0.028975963121501483,
+        "medical_sam2": 0.47863247863247865,
+        "samed2": 0.3930635838150289,
+        "gvt_v3": 0.79
+      }
+    },
+    {
+      "dataset": "BraTS_T1CE",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00158-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00158-000_mod1_gt_.nii.gz",
+      "cut_idx": 22,
+      "cut_axis": 0,
+      "voxel_pct": 0.006137758397932816,
+      "dice": {
+        "sam2_small": 0.5143228943718645,
+        "sam_med3d": 0.3192528031029179,
+        "medical_sam2": 0.5504932805095937,
+        "samed2": 0.21448497289331017,
+        "gvt_v3": 0.8551650692225772
+      }
+    },
+    {
+      "dataset": "totalseg_mr",
+      "area": "Whole body",
+      "label": "Total body MRI",
+      "label_id": 37,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0246_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0246_mod1_gt_.nii.gz",
+      "cut_idx": 75,
+      "cut_axis": 1,
+      "voxel_pct": 0.00203334739972671,
+      "dice": {
+        "sam2_small": 0.4705614163954357,
+        "sam_med3d": 0.328894425412644,
+        "medical_sam2": 0.4122072320577762,
+        "samed2": 0.499101684492301,
+        "gvt_v3": 0.763080005464232
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_tse_sag",
+      "area": "Knee/MSK",
+      "label": "6",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9993650_V00_TSE_SAG_LEFT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9993650_V00_TSE_SAG_LEFT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 76,
+      "cut_axis": 2,
+      "voxel_pct": 0.0008095635308159722,
+      "dice": {
+        "sam2_small": 0.4217958416431699,
+        "sam_med3d": 0.05730295398192077,
+        "medical_sam2": 0.12114036527325159,
+        "samed2": 0.5115326619133608,
+        "gvt_v3": 0.7326118216907591
+      }
+    },
+    {
+      "dataset": "HipMRI",
+      "area": "Pelvis",
+      "label": "Bladder",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/O025_Week2_LFOV_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/O025_Week2_LFOV_gt_1.nii.gz",
+      "cut_idx": 99,
+      "cut_axis": 0,
+      "voxel_pct": 0.0029714107513427734,
+      "dice": {
+        "sam2_small": 0.01980047794257103,
+        "sam_med3d": 0.6276263781984606,
+        "medical_sam2": 0.4542900261340073,
+        "samed2": 0.712138479733362,
+        "gvt_v3": 0.9306390860091982
+      }
+    },
+    {
+      "dataset": "SpineMR",
+      "area": "Spine",
+      "label": "Vertebrae",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case168_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case168_mod1_gt_.nii.gz",
+      "cut_idx": 7,
+      "cut_axis": 0,
+      "voxel_pct": 0.00581198347107438,
+      "dice": {
+        "sam2_small": 0.6622703721149317,
+        "sam_med3d": 0.11953328981723238,
+        "medical_sam2": 0.05415433275211873,
+        "samed2": 0.6539989167719805,
+        "gvt_v3": 0.8777664384735144
+      }
+    },
+    {
+      "dataset": "MSK_shoulder",
+      "area": "Knee/MSK",
+      "label": "Humerus cartilage",
+      "label_id": 225,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon27_20130419_001_005_t2_trufi3d_we_cor_p2_iso_highRes_Normal_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon27_20130419_001_005_t2_trufi3d_we_cor_p2_iso_highRes_Normal_gt_1.nii.gz",
+      "cut_idx": 60,
+      "cut_axis": 0,
+      "voxel_pct": 0.0005699920654296875,
+      "dice": {
+        "sam2_small": 0.43246909948794293,
+        "sam_med3d": 0.22064756116728662,
+        "medical_sam2": 0.37162677237383746,
+        "samed2": 0.5768000591135085,
+        "gvt_v3": 0.7561486264914361
+      }
+    },
+    {
+      "dataset": "WMH_T1",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 49,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Amsterdam_GE3T_137_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Amsterdam_GE3T_137_mod1_gt_.nii.gz",
+      "cut_idx": 9,
+      "cut_axis": 0,
+      "voxel_pct": 0.00011696203102453103,
+      "dice": {
+        "sam2_small": 0.09507042253521127,
+        "sam_med3d": 0.011766373688687269,
+        "medical_sam2": 0.2802547770700637,
+        "samed2": 0.5307443365695793,
+        "gvt_v3": 0.7076923076923077
+      }
+    },
+    {
+      "dataset": "MSK_T2",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/2103_Anon21_T2_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/2103_Anon21_T2_gt_1.nii.gz",
+      "cut_idx": 181,
+      "cut_axis": 0,
+      "voxel_pct": 0.0023241011706529825,
+      "dice": {
+        "sam2_small": 0.6739823710012876,
+        "sam_med3d": 0.008338287640821488,
+        "medical_sam2": 0.05999822724343541,
+        "samed2": 0.07095026738792054,
+        "gvt_v3": 0.8449642119476596
+      }
+    },
+    {
+      "dataset": "MSD_Hippocampus",
+      "area": "Brain",
+      "label": "Anterior Hippocampus",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_124_img_MRI.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_124_gt_MRI.nii.gz",
+      "cut_idx": 13,
+      "cut_axis": 0,
+      "voxel_pct": 0.02034843205574913,
+      "dice": {
+        "sam2_small": 0.7448186528497409,
+        "sam_med3d": 0.24107926877943642,
+        "medical_sam2": 0.052789442111577684,
+        "samed2": 0.7574226152874289,
+        "gvt_v3": 0.9029993618379069
+      }
+    },
+    {
+      "dataset": "ZIB_OAI",
+      "area": "Knee/MSK",
+      "label": "Bone(Femur)",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9331465_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9331465_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_gt_1.nii.gz",
+      "cut_idx": 98,
+      "cut_axis": 2,
+      "voxel_pct": 0.07304886711968316,
+      "dice": {
+        "sam2_small": 0.8186214917272605,
+        "sam_med3d": 0.6946912148405324,
+        "medical_sam2": 0.020930813895939832,
+        "samed2": 0.7216779431664412,
+        "gvt_v3": 0.9640016898441524
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_dess_sag",
+      "area": "Knee/MSK",
+      "label": "5",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9908796_V00_DESS_SAG_LEFT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9908796_V00_DESS_SAG_LEFT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 78,
+      "cut_axis": 2,
+      "voxel_pct": 0.0072662353515625,
+      "dice": {
+        "sam2_small": 0.6197965606362218,
+        "sam_med3d": 0.7515674167008207,
+        "medical_sam2": 0.048310927363938175,
+        "samed2": 0.8137405541561713,
+        "gvt_v3": 0.9538193706531897
+      }
+    },
+    {
+      "dataset": "MSD_BrainTumour",
+      "area": "Brain",
+      "label": "Enhancing tumour",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_129_img_t1gd.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_129_gt_t1gd.nii.gz",
+      "cut_idx": 92,
+      "cut_axis": 2,
+      "voxel_pct": 0.006154681899641577,
+      "dice": {
+        "sam2_small": 0.7479182273176346,
+        "sam_med3d": 0.7223428165280366,
+        "medical_sam2": 0.13037909409983864,
+        "samed2": 0.765078601219121,
+        "gvt_v3": 0.8988202710046103
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_flash_cor",
+      "area": "Knee/MSK",
+      "label": "5",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9958234_V00_FLASH_COR_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9958234_V00_FLASH_COR_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 88,
+      "cut_axis": 2,
+      "voxel_pct": 0.007469134860568576,
+      "dice": {
+        "sam2_small": 0.78010120493596,
+        "sam_med3d": 0.8096086004806309,
+        "medical_sam2": 0.7806103766556814,
+        "samed2": 0.7930298271070396,
+        "gvt_v3": 0.9414944144966118
+      }
+    },
+    {
+      "dataset": "ISLES2022_DWI",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 14,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0108_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0108_mod1_gt_.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 0,
+      "voxel_pct": 0.0011160714285714285,
+      "dice": {
+        "sam2_small": 0.6682577565632458,
+        "sam_med3d": 0.05803509741605638,
+        "medical_sam2": 0.5661252900232019,
+        "samed2": 0.712401055408971,
+        "gvt_v3": 0.8387096774193549
+      }
+    },
+    {
+      "dataset": "BraTS_T1",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-01015-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-01015-000_mod1_gt_.nii.gz",
+      "cut_idx": 46,
+      "cut_axis": 0,
+      "voxel_pct": 0.05082411694101509,
+      "dice": {
+        "sam2_small": 0.7676687009389392,
+        "sam_med3d": 0.7465227219316246,
+        "medical_sam2": 0.7564434757725311,
+        "samed2": 0.7780734433209153,
+        "gvt_v3": 0.8717740606460118
+      }
+    },
+    {
+      "dataset": "MSK_PD",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2904_Anon29_PD_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2904_Anon29_PD_gt_1.nii.gz",
+      "cut_idx": 141,
+      "cut_axis": 0,
+      "voxel_pct": 0.003056623090655595,
+      "dice": {
+        "sam2_small": 0.7375424477586519,
+        "sam_med3d": 0.021641753303519178,
+        "medical_sam2": 0.4260762354875167,
+        "samed2": 0.10854962562993462,
+        "gvt_v3": 0.8224986563230523
+      }
+    },
+    {
+      "dataset": "BraTS_FLAIR",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-00803-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-00803-000_mod1_gt_.nii.gz",
+      "cut_idx": 37,
+      "cut_axis": 0,
+      "voxel_pct": 0.04075298254985755,
+      "dice": {
+        "sam2_small": 0.831872619648511,
+        "sam_med3d": 0.8497601076152754,
+        "medical_sam2": 0.8039308190504109,
+        "samed2": 0.839773989902506,
+        "gvt_v3": 0.9340795398685113
+      }
+    },
+    {
+      "dataset": "ACDC",
+      "area": "Cardiac",
+      "label": "Myocardium",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient133_frame10_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient133_frame10_gt_1.nii.gz",
+      "cut_idx": 1,
+      "cut_axis": 2,
+      "voxel_pct": 0.00989990234375,
+      "dice": {
+        "sam2_small": 0.7999113998818665,
+        "sam_med3d": 0.45204717400979083,
+        "medical_sam2": 0.7965256277949776,
+        "samed2": 0.7973062695627431,
+        "gvt_v3": 0.8833738285317598
+      }
+    },
+    {
+      "dataset": "Picai",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10095_1000095_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10095_1000095_gt_1.nii.gz",
+      "cut_idx": 13,
+      "cut_axis": 0,
+      "voxel_pct": 0.004367651762785735,
+      "dice": {
+        "sam2_small": 0.6548528363377126,
+        "sam_med3d": 0.10116315986954137,
+        "medical_sam2": 0.7685738684884714,
+        "samed2": 0.8122523743097677,
+        "gvt_v3": 0.8932035821266161
+      }
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Stomach",
+      "label_id": 7,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0544_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0544_mod1_gt_.nii.gz",
+      "cut_idx": 47,
+      "cut_axis": 0,
+      "voxel_pct": 0.008486520820143506,
+      "dice": {
+        "sam2_small": 0.5756115805688856,
+        "sam_med3d": 0.07888849858566437,
+        "medical_sam2": 0.4251915309958447,
+        "samed2": 0.7228221695927508,
+        "gvt_v3": 0.7979216053806715
+      }
+    },
+    {
+      "dataset": "OAIAKOA",
+      "area": "Knee/MSK",
+      "label": "Patella",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_96_reorient_akoa_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_96_reorient_akoa_gt_1.nii.gz",
+      "cut_idx": 88,
+      "cut_axis": 2,
+      "voxel_pct": 0.006021669175889757,
+      "dice": {
+        "sam2_small": 0.8676586801176965,
+        "sam_med3d": 0.8581023437621182,
+        "medical_sam2": 0.7415579050446012,
+        "samed2": 0.8037799205200086,
+        "gvt_v3": 0.9422951609247506
+      }
+    },
+    {
+      "dataset": "MSK_FLASH",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Patella)",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/2205_Anon22_FLASH_3d_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/2205_Anon22_FLASH_3d_gt_1.nii.gz",
+      "cut_idx": 227,
+      "cut_axis": 2,
+      "voxel_pct": 0.0003969798770611955,
+      "dice": {
+        "sam2_small": 0.22052891080233078,
+        "sam_med3d": 0.21469038045667957,
+        "medical_sam2": 0.6258997527730982,
+        "samed2": 0.5062301045929968,
+        "gvt_v3": 0.6980914429530202
+      }
+    },
+    {
+      "dataset": "ISLES2022_ADC",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0202_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0202_mod1_gt_.nii.gz",
+      "cut_idx": 5,
+      "cut_axis": 0,
+      "voxel_pct": 0.002495659722222222,
+      "dice": {
+        "sam2_small": 0.36015325670498083,
+        "sam_med3d": 0.29245096096691103,
+        "medical_sam2": 0.41563218390804596,
+        "samed2": 0.7007733491969066,
+        "gvt_v3": 0.7653383934218849
+      }
+    },
+    {
+      "dataset": "ProstateT2",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0244_4_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0244_4_mod1_gt_.nii.gz",
+      "cut_idx": 9,
+      "cut_axis": 0,
+      "voxel_pct": 0.07416478207236842,
+      "dice": {
+        "sam2_small": 0.8923772091285274,
+        "sam_med3d": 0.47862400833686664,
+        "medical_sam2": 0.8194170403587444,
+        "samed2": 0.8674643150951838,
+        "gvt_v3": 0.9370960593251173
+      }
+    },
+    {
+      "dataset": "PROMISE",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case23_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case23_gt_1.nii.gz",
+      "cut_idx": 15,
+      "cut_axis": 0,
+      "voxel_pct": 0.012634684244791666,
+      "dice": {
+        "sam2_small": 0.5923142812646005,
+        "sam_med3d": 0.3498861047835991,
+        "medical_sam2": 0.5277914040979585,
+        "samed2": 0.8587647756260554,
+        "gvt_v3": 0.8967288456339552
+      }
+    },
+    {
+      "dataset": "ProstateADC",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0182_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0182_mod1_gt_.nii.gz",
+      "cut_idx": 9,
+      "cut_axis": 0,
+      "voxel_pct": 0.03846312830687831,
+      "dice": {
+        "sam2_small": 0.8975110722974238,
+        "sam_med3d": 0.8115334504050303,
+        "medical_sam2": 0.8001164652787888,
+        "samed2": 0.8989244248165824,
+        "gvt_v3": 0.9360884826809722
+      }
+    },
+    {
+      "dataset": "ZIB_OAI",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9064927_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9064927_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_gt_1.nii.gz",
+      "cut_idx": 110,
+      "cut_axis": 2,
+      "voxel_pct": 0.006907908121744791,
+      "dice": {
+        "sam2_small": 0.5637035518555674,
+        "sam_med3d": 0.0010390554985518165,
+        "medical_sam2": 0.003914206890829513,
+        "samed2": 0.2082863387138031,
+        "gvt_v3": 0.8849984008148082
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_flash_cor",
+      "area": "Knee/MSK",
+      "label": "2",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9912946_V00_FLASH_COR_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9912946_V00_FLASH_COR_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 101,
+      "cut_axis": 2,
+      "voxel_pct": 0.005239105224609375,
+      "dice": {
+        "sam2_small": 0.48919344969561207,
+        "sam_med3d": 0.0026315949780395835,
+        "medical_sam2": 0.002773223161835905,
+        "samed2": 0.16203878128532104,
+        "gvt_v3": 0.7566996530626128
+      }
+    },
+    {
+      "dataset": "WMH_FLAIR",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 22,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Singapore_97_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Singapore_97_mod1_gt_.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 0,
+      "voxel_pct": 2.80621408045977e-05,
+      "dice": {
+        "sam2_small": 0.015513897866839044,
+        "sam_med3d": 0.0061330880098129405,
+        "medical_sam2": 0.5,
+        "samed2": 0.0,
+        "gvt_v3": 0.7671232876712328
+      }
+    },
+    {
+      "dataset": "BraTS_T1CE",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00052-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00052-000_mod1_gt_.nii.gz",
+      "cut_idx": 27,
+      "cut_axis": 0,
+      "voxel_pct": 0.009907525510204082,
+      "dice": {
+        "sam2_small": 0.6630389489423242,
+        "sam_med3d": 0.5278291649065564,
+        "medical_sam2": 0.5416386768447837,
+        "samed2": 0.08579007526580258,
+        "gvt_v3": 0.906268070864072
+      }
+    },
+    {
+      "dataset": "totalseg_mr",
+      "area": "Whole body",
+      "label": "Total body MRI",
+      "label_id": 8,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0030_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0030_mod1_gt_.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 1,
+      "voxel_pct": 9.997737683387789e-05,
+      "dice": {
+        "sam2_small": 0.1309510598157807,
+        "sam_med3d": 0.05437297547431744,
+        "medical_sam2": 0.45901639344262296,
+        "samed2": 0.5471236230110159,
+        "gvt_v3": 0.7780126849894292
+      }
+    },
+    {
+      "dataset": "MSD_Hippocampus",
+      "area": "Brain",
+      "label": "Posterior Hippocampus",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_249_img_MRI.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_249_gt_MRI.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 0,
+      "voxel_pct": 0.027661906108597284,
+      "dice": {
+        "sam2_small": 0.5974171813587872,
+        "sam_med3d": 0.19520130134200894,
+        "medical_sam2": 0.04369538077403246,
+        "samed2": 0.6620344635908838,
+        "gvt_v3": 0.8736717827626919
+      }
+    },
+    {
+      "dataset": "SpineMR",
+      "area": "Spine",
+      "label": "Vertebrae",
+      "label_id": 7,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case166_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case166_mod1_gt_.nii.gz",
+      "cut_idx": 6,
+      "cut_axis": 0,
+      "voxel_pct": 0.007482459538567493,
+      "dice": {
+        "sam2_small": 0.610360561868122,
+        "sam_med3d": 0.043654928110022924,
+        "medical_sam2": 0.45415233415233414,
+        "samed2": 0.6511063624457158,
+        "gvt_v3": 0.8607987644620262
+      }
+    },
+    {
+      "dataset": "crossmoda",
+      "area": "Head/Neck",
+      "label": "Vestibular Schwannoma",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ldn_17_ceT1_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ldn_17_ceT1_mod1_gt_.nii.gz",
+      "cut_idx": 6,
+      "cut_axis": 0,
+      "voxel_pct": 0.00019073486328125,
+      "dice": {
+        "sam2_small": 0.34603709949409783,
+        "sam_med3d": 0.36376759292674127,
+        "medical_sam2": 0.5912698412698413,
+        "samed2": 0.44799498746867167,
+        "gvt_v3": 0.7633495145631068
+      }
+    },
+    {
+      "dataset": "MSK_shoulder",
+      "area": "Knee/MSK",
+      "label": "Humerus cartilage",
+      "label_id": 225,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon25_20130419_001_005_t2_trufi3d_we_cor_p2_iso_highRes_Normal_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_shoulder/testing/Anon25_20130419_001_005_t2_trufi3d_we_cor_p2_iso_highRes_Normal_gt_1.nii.gz",
+      "cut_idx": 75,
+      "cut_axis": 0,
+      "voxel_pct": 0.00083636474609375,
+      "dice": {
+        "sam2_small": 0.5722511858467587,
+        "sam_med3d": 0.5424902046147149,
+        "medical_sam2": 0.5626646791446657,
+        "samed2": 0.6189873229155805,
+        "gvt_v3": 0.7908469764985476
+      }
+    },
+    {
+      "dataset": "HipMRI",
+      "area": "Pelvis",
+      "label": "Prostate",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/R024_Week6_LFOV_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/R024_Week6_LFOV_gt_1.nii.gz",
+      "cut_idx": 45,
+      "cut_axis": 0,
+      "voxel_pct": 0.0011472702026367188,
+      "dice": {
+        "sam2_small": 0.4089644378749674,
+        "sam_med3d": 0.6993768021579388,
+        "medical_sam2": 0.39714825866113934,
+        "samed2": 0.7238825363825364,
+        "gvt_v3": 0.8928156712273438
+      }
+    },
+    {
+      "dataset": "WMH_T1",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 14,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Utrecht_49_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Utrecht_49_mod1_gt_.nii.gz",
+      "cut_idx": 6,
+      "cut_axis": 0,
+      "voxel_pct": 2.8211805555555554e-05,
+      "dice": {
+        "sam2_small": 0.16790123456790124,
+        "sam_med3d": 0.008658969804618118,
+        "medical_sam2": 0.5507246376811594,
+        "samed2": 0.2937062937062937,
+        "gvt_v3": 0.7088607594936709
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_tse_sag",
+      "area": "Knee/MSK",
+      "label": "2",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9912946_V01_TSE_SAG_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9912946_V01_TSE_SAG_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 106,
+      "cut_axis": 2,
+      "voxel_pct": 0.0055247836642795135,
+      "dice": {
+        "sam2_small": 0.5624930527251844,
+        "sam_med3d": 0.024651238510281264,
+        "medical_sam2": 0.05449056621053704,
+        "samed2": 0.09776710117687401,
+        "gvt_v3": 0.7086410023164943
+      }
+    },
+    {
+      "dataset": "MSD_BrainTumour",
+      "area": "Brain",
+      "label": "Edema",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_333_img_FLAIR.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_333_gt_FLAIR.nii.gz",
+      "cut_idx": 98,
+      "cut_axis": 2,
+      "voxel_pct": 0.003677755376344086,
+      "dice": {
+        "sam2_small": 0.6757902424309778,
+        "sam_med3d": 0.6911873247059981,
+        "medical_sam2": 0.2430476146914879,
+        "samed2": 0.7210522652933399,
+        "gvt_v3": 0.853458993998373
+      }
+    },
+    {
+      "dataset": "ISLES2022_DWI",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0091_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0091_mod1_gt_.nii.gz",
+      "cut_idx": 10,
+      "cut_axis": 0,
+      "voxel_pct": 0.020380434782608696,
+      "dice": {
+        "sam2_small": 0.6774331681654127,
+        "sam_med3d": 0.6567924091645453,
+        "medical_sam2": 0.580700522661674,
+        "samed2": 0.7452969773832171,
+        "gvt_v3": 0.8689239552771391
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_dess_sag",
+      "area": "Knee/MSK",
+      "label": "3",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9958234_V00_DESS_SAG_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9958234_V00_DESS_SAG_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 99,
+      "cut_axis": 2,
+      "voxel_pct": 0.0635658688015408,
+      "dice": {
+        "sam2_small": 0.8207192538720096,
+        "sam_med3d": 0.11776200851439816,
+        "medical_sam2": 0.01354353966535205,
+        "samed2": 0.8358460658481554,
+        "gvt_v3": 0.9525947305435207
+      }
+    },
+    {
+      "dataset": "OAIAKOA",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_96_reorient_akoa_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_96_reorient_akoa_gt_1.nii.gz",
+      "cut_idx": 108,
+      "cut_axis": 2,
+      "voxel_pct": 0.0034484015570746527,
+      "dice": {
+        "sam2_small": 0.3943179497651623,
+        "sam_med3d": 0.001207257977241664,
+        "medical_sam2": 0.013012852702867768,
+        "samed2": 0.12943628637006382,
+        "gvt_v3": 0.6908441338015237
+      }
+    },
+    {
+      "dataset": "MSK_T2",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Patella)",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/2103_Anon21_T2_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/2103_Anon21_T2_gt_1.nii.gz",
+      "cut_idx": 179,
+      "cut_axis": 0,
+      "voxel_pct": 0.0006830761095409605,
+      "dice": {
+        "sam2_small": 0.7785743102752692,
+        "sam_med3d": 0.12133794229393209,
+        "medical_sam2": 0.20391244848398554,
+        "samed2": 0.6940242566359774,
+        "gvt_v3": 0.8719058466211086
+      }
+    },
+    {
+      "dataset": "BraTS_T1",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-00727-001_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-00727-001_mod1_gt_.nii.gz",
+      "cut_idx": 33,
+      "cut_axis": 0,
+      "voxel_pct": 0.03322792658730159,
+      "dice": {
+        "sam2_small": 0.7525811234176154,
+        "sam_med3d": 0.7093617040557869,
+        "medical_sam2": 0.6941378667715818,
+        "samed2": 0.7256780747028463,
+        "gvt_v3": 0.8432593705338048
+      }
+    },
+    {
+      "dataset": "Picai",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10111_1000111_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10111_1000111_gt_1.nii.gz",
+      "cut_idx": 13,
+      "cut_axis": 0,
+      "voxel_pct": 0.005159589979383681,
+      "dice": {
+        "sam2_small": 0.7077037197146844,
+        "sam_med3d": 0.22463595671142841,
+        "medical_sam2": 0.7045857314047494,
+        "samed2": 0.8419307520704092,
+        "gvt_v3": 0.9188767850956542
+      }
+    },
+    {
+      "dataset": "BraTS_FLAIR",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-00032-001_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-00032-001_mod1_gt_.nii.gz",
+      "cut_idx": 35,
+      "cut_axis": 0,
+      "voxel_pct": 0.028741788663663663,
+      "dice": {
+        "sam2_small": 0.8339353638179678,
+        "sam_med3d": 0.7922539213457604,
+        "medical_sam2": 0.7210786187076754,
+        "samed2": 0.8631163000950852,
+        "gvt_v3": 0.9337424466859467
+      }
+    },
+    {
+      "dataset": "MSK_FLASH",
+      "area": "Knee/MSK",
+      "label": "Patella",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/2205_Anon22_FLASH_3d_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/2205_Anon22_FLASH_3d_gt_1.nii.gz",
+      "cut_idx": 228,
+      "cut_axis": 2,
+      "voxel_pct": 0.002022146286604092,
+      "dice": {
+        "sam2_small": 0.4894308809019275,
+        "sam_med3d": 0.8401435962411572,
+        "medical_sam2": 0.8428328744654677,
+        "samed2": 0.7845313830586585,
+        "gvt_v3": 0.9131079190503234
+      }
+    },
+    {
+      "dataset": "ACDC",
+      "area": "Cardiac",
+      "label": "Myocardium",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient136_frame12_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient136_frame12_gt_1.nii.gz",
+      "cut_idx": 2,
+      "cut_axis": 2,
+      "voxel_pct": 0.005705656828703704,
+      "dice": {
+        "sam2_small": 0.7013838310269482,
+        "sam_med3d": 0.3554151106004022,
+        "medical_sam2": 0.6703980099502488,
+        "samed2": 0.6298438403701562,
+        "gvt_v3": 0.7674247982391783
+      }
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Inferior Vena Cava",
+      "label_id": 9,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0582_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0582_mod1_gt_.nii.gz",
+      "cut_idx": 27,
+      "cut_axis": 1,
+      "voxel_pct": 0.0018289032567049808,
+      "dice": {
+        "sam2_small": 0.2830992662817377,
+        "sam_med3d": 0.1851512373968836,
+        "medical_sam2": 0.09526558891454966,
+        "samed2": 0.6329317269076306,
+        "gvt_v3": 0.697855984625548
+      }
+    },
+    {
+      "dataset": "ISLES2022_ADC",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0033_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0033_mod1_gt_.nii.gz",
+      "cut_idx": 17,
+      "cut_axis": 0,
+      "voxel_pct": 0.00037280537214885956,
+      "dice": {
+        "sam2_small": 0.1846590909090909,
+        "sam_med3d": 0.04718100890207715,
+        "medical_sam2": 0.37425149700598803,
+        "samed2": 0.6863468634686347,
+        "gvt_v3": 0.7446808510638298
+      }
+    },
+    {
+      "dataset": "MSK_PD",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Patella)",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2704_Anon27_PD_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2704_Anon27_PD_gt_1.nii.gz",
+      "cut_idx": 96,
+      "cut_axis": 0,
+      "voxel_pct": 0.0009672390575849692,
+      "dice": {
+        "sam2_small": 0.7873295986542459,
+        "sam_med3d": 0.4694458291791293,
+        "medical_sam2": 0.6718184406393622,
+        "samed2": 0.6922669007259495,
+        "gvt_v3": 0.8335825441656975
+      }
+    },
+    {
+      "dataset": "ProstateT2",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0138_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_T2-ProstateX-0138_mod1_gt_.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 0,
+      "voxel_pct": 0.05227084689670139,
+      "dice": {
+        "sam2_small": 0.8835775272973092,
+        "sam_med3d": 0.2840851101595261,
+        "medical_sam2": 0.7735065937049049,
+        "samed2": 0.870284536025119,
+        "gvt_v3": 0.9259863778609561
+      }
+    },
+    {
+      "dataset": "ProstateADC",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0321_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0321_mod1_gt_.nii.gz",
+      "cut_idx": 8,
+      "cut_axis": 0,
+      "voxel_pct": 0.020781017485119048,
+      "dice": {
+        "sam2_small": 0.8616600790513834,
+        "sam_med3d": 0.6957558890766325,
+        "medical_sam2": 0.7165596919127086,
+        "samed2": 0.8973988439306358,
+        "gvt_v3": 0.9344603020645698
+      }
+    },
+    {
+      "dataset": "PROMISE",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case20_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case20_gt_1.nii.gz",
+      "cut_idx": 12,
+      "cut_axis": 0,
+      "voxel_pct": 0.01317795463230299,
+      "dice": {
+        "sam2_small": 0.5141198062603722,
+        "sam_med3d": 0.05920983564488096,
+        "medical_sam2": 0.0007257711318275668,
+        "samed2": 0.8350226923589531,
+        "gvt_v3": 0.8700995825462348
+      }
+    },
+    {
+      "dataset": "ZIB_OAI",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Tibia)",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9023193_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9023193_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_gt_1.nii.gz",
+      "cut_idx": 55,
+      "cut_axis": 2,
+      "voxel_pct": 0.003068330552842882,
+      "dice": {
+        "sam2_small": 0.301447202384841,
+        "sam_med3d": 0.22099932046672902,
+        "medical_sam2": 0.0,
+        "samed2": 0.49509870589096844,
+        "gvt_v3": 0.7666377525500352
+      }
+    },
+    {
+      "dataset": "WMH_FLAIR",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 74,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Singapore_88_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Singapore_88_mod1_gt_.nii.gz",
+      "cut_idx": 28,
+      "cut_axis": 0,
+      "voxel_pct": 1.9159668549346018e-05,
+      "dice": {
+        "sam2_small": 0.11267605633802817,
+        "sam_med3d": 0.035256410256410256,
+        "medical_sam2": 0.5098039215686274,
+        "samed2": 0.0,
+        "gvt_v3": 0.7647058823529411
+      }
+    },
+    {
+      "dataset": "totalseg_mr",
+      "area": "Whole body",
+      "label": "Total body MRI",
+      "label_id": 34,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0053_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0053_mod1_gt_.nii.gz",
+      "cut_idx": 8,
+      "cut_axis": 1,
+      "voxel_pct": 0.06282963809288537,
+      "dice": {
+        "sam2_small": 0.4443992780605193,
+        "sam_med3d": 0.28220077604218485,
+        "medical_sam2": 0.6231727864721687,
+        "samed2": 0.6756513127824895,
+        "gvt_v3": 0.8951594070746272
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_tse_sag",
+      "area": "Knee/MSK",
+      "label": "6",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9993650_V01_TSE_SAG_LEFT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9993650_V01_TSE_SAG_LEFT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 85,
+      "cut_axis": 2,
+      "voxel_pct": 0.0008239322238498264,
+      "dice": {
+        "sam2_small": 0.430981930274554,
+        "sam_med3d": 0.051755030107211046,
+        "medical_sam2": 0.25779113448534935,
+        "samed2": 0.5247305009511731,
+        "gvt_v3": 0.7393167289141443
+      }
+    },
+    {
+      "dataset": "BraTS_T1CE",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-01028-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-01028-000_mod1_gt_.nii.gz",
+      "cut_idx": 10,
+      "cut_axis": 0,
+      "voxel_pct": 0.004513245884773662,
+      "dice": {
+        "sam2_small": 0.604611672178032,
+        "sam_med3d": 0.31953743152769326,
+        "medical_sam2": 0.5641165631611275,
+        "samed2": 0.40693916349809883,
+        "gvt_v3": 0.8180321641129543
+      }
+    },
+    {
+      "dataset": "SpineMR",
+      "area": "Spine",
+      "label": "Vertebrae",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case138_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case138_mod1_gt_.nii.gz",
+      "cut_idx": 5,
+      "cut_axis": 0,
+      "voxel_pct": 0.009149879476584022,
+      "dice": {
+        "sam2_small": 0.7118020866121976,
+        "sam_med3d": 0.0419830473790214,
+        "medical_sam2": 0.004901792360991811,
+        "samed2": 0.6990361091283571,
+        "gvt_v3": 0.8904656373587354
+      }
+    },
+    {
+      "dataset": "crossmoda",
+      "area": "Head/Neck",
+      "label": "Cochlea",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ukm_10_ceT1_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ukm_10_ceT1_mod1_gt_.nii.gz",
+      "cut_idx": 2,
+      "cut_axis": 0,
+      "voxel_pct": 0.00015428331163194444,
+      "dice": {
+        "sam2_small": 0.5865384615384616,
+        "sam_med3d": 0.27218463987266217,
+        "medical_sam2": 0.4140625,
+        "samed2": 0.20392156862745098,
+        "gvt_v3": 0.7394957983193278
+      }
+    },
+    {
+      "dataset": "WMH_T1",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 11,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Singapore_63_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Singapore_63_mod1_gt_.nii.gz",
+      "cut_idx": 3,
+      "cut_axis": 0,
+      "voxel_pct": 3.928699712643678e-05,
+      "dice": {
+        "sam2_small": 0.6666666666666666,
+        "sam_med3d": 0.04187437686939183,
+        "medical_sam2": 0.6355140186915887,
+        "samed2": 0.6614173228346457,
+        "gvt_v3": 0.8089887640449438
+      }
+    },
+    {
+      "dataset": "HipMRI",
+      "area": "Pelvis",
+      "label": "Rectum",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/T009_Week0_LFOV_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/T009_Week0_LFOV_gt_1.nii.gz",
+      "cut_idx": 69,
+      "cut_axis": 0,
+      "voxel_pct": 0.0014231204986572266,
+      "dice": {
+        "sam2_small": 0.5538261058423225,
+        "sam_med3d": 0.1555456537076232,
+        "medical_sam2": 0.5350329517863337,
+        "samed2": 0.6810200030539013,
+        "gvt_v3": 0.8162210023021074
+      }
+    },
+    {
+      "dataset": "MSD_Hippocampus",
+      "area": "Brain",
+      "label": "Anterior Hippocampus",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_007_img_MRI.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_007_gt_MRI.nii.gz",
+      "cut_idx": 14,
+      "cut_axis": 0,
+      "voxel_pct": 0.028817271589486857,
+      "dice": {
+        "sam2_small": 0.7691924227318045,
+        "sam_med3d": 0.2645631067961165,
+        "medical_sam2": 0.010752688172043012,
+        "samed2": 0.7176151761517615,
+        "gvt_v3": 0.9002724795640327
+      }
+    },
+    {
+      "dataset": "MSD_BrainTumour",
+      "area": "Brain",
+      "label": "Edema",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_293_img_t1gd.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_293_gt_t1gd.nii.gz",
+      "cut_idx": 104,
+      "cut_axis": 2,
+      "voxel_pct": 0.006018817204301075,
+      "dice": {
+        "sam2_small": 0.612999924887502,
+        "sam_med3d": 0.6590604894168905,
+        "medical_sam2": 0.5209309843219654,
+        "samed2": 0.6758523388192209,
+        "gvt_v3": 0.8048010210760571
+      }
+    },
+    {
+      "dataset": "ISLES2022_DWI",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0029_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0029_mod1_gt_.nii.gz",
+      "cut_idx": 0,
+      "cut_axis": 0,
+      "voxel_pct": 0.00015943877551020407,
+      "dice": {
+        "sam2_small": 0.4444444444444444,
+        "sam_med3d": 0.007194244604316547,
+        "medical_sam2": 0.6785714285714286,
+        "samed2": 0.7076923076923077,
+        "gvt_v3": 0.819672131147541
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_dess_sag",
+      "area": "Knee/MSK",
+      "label": "1",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9992358_V01_DESS_SAG_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9992358_V01_DESS_SAG_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 105,
+      "cut_axis": 2,
+      "voxel_pct": 0.08866649203830296,
+      "dice": {
+        "sam2_small": 0.8634628791186902,
+        "sam_med3d": 0.7062047622848842,
+        "medical_sam2": 0.4454359536408338,
+        "samed2": 0.776748294043991,
+        "gvt_v3": 0.971406331871316
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_flash_cor",
+      "area": "Knee/MSK",
+      "label": "4",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9954040_V00_FLASH_COR_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9954040_V00_FLASH_COR_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 109,
+      "cut_axis": 2,
+      "voxel_pct": 0.0016255272759331597,
+      "dice": {
+        "sam2_small": 0.6470517659870977,
+        "sam_med3d": 0.23508500772797528,
+        "medical_sam2": 0.5808161493780531,
+        "samed2": 0.47664252370450805,
+        "gvt_v3": 0.7479669347631814
+      }
+    },
+    {
+      "dataset": "MSK_FLASH",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/405_Anon4_FLASH_3d_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_FLASH/testing/405_Anon4_FLASH_3d_gt_1.nii.gz",
+      "cut_idx": 71,
+      "cut_axis": 1,
+      "voxel_pct": 0.00475302357819711,
+      "dice": {
+        "sam2_small": 0.1324866655274343,
+        "sam_med3d": 0.001874625921785186,
+        "medical_sam2": 0.015582621586563568,
+        "samed2": 0.24521688362711336,
+        "gvt_v3": 0.6026053749706749
+      }
+    },
+    {
+      "dataset": "OAIAKOA",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Tibia)",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_96_reorient_akoa_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_96_reorient_akoa_gt_1.nii.gz",
+      "cut_idx": 118,
+      "cut_axis": 2,
+      "voxel_pct": 0.0014126247829861112,
+      "dice": {
+        "sam2_small": 0.3880061186901008,
+        "sam_med3d": 0.04085716419024864,
+        "medical_sam2": 0.3753092379170941,
+        "samed2": 0.5038954563397253,
+        "gvt_v3": 0.6674803524648726
+      }
+    },
+    {
+      "dataset": "BraTS_T1",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-01201-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-01201-000_mod1_gt_.nii.gz",
+      "cut_idx": 26,
+      "cut_axis": 0,
+      "voxel_pct": 0.026523504273504275,
+      "dice": {
+        "sam2_small": 0.7485499479872647,
+        "sam_med3d": 0.4462634640945374,
+        "medical_sam2": 0.5016706867923497,
+        "samed2": 0.6978353182925737,
+        "gvt_v3": 0.8347526709353055
+      }
+    },
+    {
+      "dataset": "MSK_T2",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Tibia)",
+      "label_id": 4,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/3103_Anon31_T2_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/3103_Anon31_T2_gt_1.nii.gz",
+      "cut_idx": 173,
+      "cut_axis": 0,
+      "voxel_pct": 0.0009188310135361362,
+      "dice": {
+        "sam2_small": 0.283874678068662,
+        "sam_med3d": 0.41607065590877856,
+        "medical_sam2": 0.2535016143234517,
+        "samed2": 0.5807897545357524,
+        "gvt_v3": 0.6604633851307341
+      }
+    },
+    {
+      "dataset": "Picai",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10210_1000214_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10210_1000214_gt_1.nii.gz",
+      "cut_idx": 12,
+      "cut_axis": 0,
+      "voxel_pct": 0.031439564215443125,
+      "dice": {
+        "sam2_small": 0.7722745170667289,
+        "sam_med3d": 0.28401167305632985,
+        "medical_sam2": 0.7713049070269136,
+        "samed2": 0.8350752588302783,
+        "gvt_v3": 0.9109900654505875
+      }
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Liver",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0544_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0544_mod1_gt_.nii.gz",
+      "cut_idx": 47,
+      "cut_axis": 0,
+      "voxel_pct": 0.03892823167273399,
+      "dice": {
+        "sam2_small": 0.44749062953847757,
+        "sam_med3d": 0.0005086332792589367,
+        "medical_sam2": 0.7279701969132517,
+        "samed2": 0.7367880564767119,
+        "gvt_v3": 0.8090801125795134
+      }
+    },
+    {
+      "dataset": "BraTS_FLAIR",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-00569-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-00569-000_mod1_gt_.nii.gz",
+      "cut_idx": 34,
+      "cut_axis": 0,
+      "voxel_pct": 0.03614730046948357,
+      "dice": {
+        "sam2_small": 0.8215693083941553,
+        "sam_med3d": 0.7431511744246987,
+        "medical_sam2": 0.7956267926035909,
+        "samed2": 0.8490113230837921,
+        "gvt_v3": 0.9183532483844844
+      }
+    },
+    {
+      "dataset": "ACDC",
+      "area": "Cardiac",
+      "label": "Right Ventricle",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient148_frame01_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient148_frame01_gt_1.nii.gz",
+      "cut_idx": 0,
+      "cut_axis": 2,
+      "voxel_pct": 0.016693115234375,
+      "dice": {
+        "sam2_small": 0.8844944448326462,
+        "sam_med3d": 0.5289886100882076,
+        "medical_sam2": 0.692624074581848,
+        "samed2": 0.845350052246604,
+        "gvt_v3": 0.94095410901943
+      }
+    },
+    {
+      "dataset": "ISLES2022_ADC",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0107_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_ADC/testing/MR_ISLES2022_ADC_sub-strokecase0107_mod1_gt_.nii.gz",
+      "cut_idx": 10,
+      "cut_axis": 0,
+      "voxel_pct": 0.011588541666666667,
+      "dice": {
+        "sam2_small": 0.4204715472321106,
+        "sam_med3d": 0.12381635039800808,
+        "medical_sam2": 0.4369944657300979,
+        "samed2": 0.46499086718274335,
+        "gvt_v3": 0.5254313966263814
+      }
+    },
+    {
+      "dataset": "ProstateT2",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_NCI-Prostate3T-01-0010_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateT2/testing/MR_Prostate_NCI-Prostate3T-01-0010_mod1_gt_.nii.gz",
+      "cut_idx": 5,
+      "cut_axis": 0,
+      "voxel_pct": 0.0296142578125,
+      "dice": {
+        "sam2_small": 0.703731601555343,
+        "sam_med3d": 0.5105053377931781,
+        "medical_sam2": 0.7793849145187679,
+        "samed2": 0.8456575540391685,
+        "gvt_v3": 0.8876445994060898
+      }
+    },
+    {
+      "dataset": "ProstateADC",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0040_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ProstateADC/testing/MR_Prostate_ADC-ProstateX-0040_mod1_gt_.nii.gz",
+      "cut_idx": 7,
+      "cut_axis": 0,
+      "voxel_pct": 0.040593521062271064,
+      "dice": {
+        "sam2_small": 0.7811462087484984,
+        "sam_med3d": 0.8375231989201957,
+        "medical_sam2": 0.8025587019268273,
+        "samed2": 0.9168990518683771,
+        "gvt_v3": 0.950428558805337
+      }
+    },
+    {
+      "dataset": "PROMISE",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case21_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/PROMISE/testing/Case21_gt_1.nii.gz",
+      "cut_idx": 12,
+      "cut_axis": 0,
+      "voxel_pct": 0.015581711478855299,
+      "dice": {
+        "sam2_small": 0.5422831730712367,
+        "sam_med3d": 0.207297950449204,
+        "medical_sam2": 0.044056123760086344,
+        "samed2": 0.8884221374601627,
+        "gvt_v3": 0.9142793490698828
+      }
+    },
+    {
+      "dataset": "MSK_PD",
+      "area": "Knee/MSK",
+      "label": "Patella",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2904_Anon29_PD_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/MSK_PD/testing/2904_Anon29_PD_gt_1.nii.gz",
+      "cut_idx": 120,
+      "cut_axis": 0,
+      "voxel_pct": 0.0038833411362003294,
+      "dice": {
+        "sam2_small": 0.9102948667157168,
+        "sam_med3d": 0.7738000940218827,
+        "medical_sam2": 0.8946901354007306,
+        "samed2": 0.7881868532283923,
+        "gvt_v3": 0.9333207498986849
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_dess_sag",
+      "area": "Knee/MSK",
+      "label": "6",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9965231_V01_DESS_SAG_LEFT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9965231_V01_DESS_SAG_LEFT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 44,
+      "cut_axis": 2,
+      "voxel_pct": 0.0007946438259548611,
+      "dice": {
+        "sam2_small": 0.4249816382310091,
+        "sam_med3d": 0.19501023668541093,
+        "medical_sam2": 0.04193863391067482,
+        "samed2": 0.44800237509542795,
+        "gvt_v3": 0.8025639817127775
+      }
+    },
+    {
+      "dataset": "WMH_FLAIR",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 29,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Amsterdam_GE3T_109_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Amsterdam_GE3T_109_mod1_gt_.nii.gz",
+      "cut_idx": 6,
+      "cut_axis": 0,
+      "voxel_pct": 0.00011837121212121212,
+      "dice": {
+        "sam2_small": 0.09295352323838081,
+        "sam_med3d": 0.011703511053315995,
+        "medical_sam2": 0.6428571428571429,
+        "samed2": 0.5909090909090909,
+        "gvt_v3": 0.8831168831168831
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_flash_cor",
+      "area": "Knee/MSK",
+      "label": "2",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9992358_V00_FLASH_COR_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_flash_cor/testing/9992358_V00_FLASH_COR_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 100,
+      "cut_axis": 2,
+      "voxel_pct": 0.005111270480685764,
+      "dice": {
+        "sam2_small": 0.5389327198914781,
+        "sam_med3d": 0.1064202514768245,
+        "medical_sam2": 0.026105195224265892,
+        "samed2": 0.17122981429710235,
+        "gvt_v3": 0.767176583622295
+      }
+    },
+    {
+      "dataset": "totalseg_mr",
+      "area": "Whole body",
+      "label": "Total body MRI",
+      "label_id": 47,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0029_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0029_mod1_gt_.nii.gz",
+      "cut_idx": 23,
+      "cut_axis": 1,
+      "voxel_pct": 0.007412153390162649,
+      "dice": {
+        "sam2_small": 0.5108937528173498,
+        "sam_med3d": 0.4593772077604478,
+        "medical_sam2": 0.6014650519345036,
+        "samed2": 0.6371280432822363,
+        "gvt_v3": 0.8532807319021226
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_tse_sag",
+      "area": "Knee/MSK",
+      "label": "2",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9912946_V00_TSE_SAG_RIGHT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9912946_V00_TSE_SAG_RIGHT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 102,
+      "cut_axis": 2,
+      "voxel_pct": 0.0058443281385633684,
+      "dice": {
+        "sam2_small": 0.558957596581845,
+        "sam_med3d": 0.02748318538569515,
+        "medical_sam2": 0.03557380067624117,
+        "samed2": 0.10726099361357568,
+        "gvt_v3": 0.7587013311794744
+      }
+    },
+    {
+      "dataset": "BraTS_T1CE",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00166-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00166-000_mod1_gt_.nii.gz",
+      "cut_idx": 21,
+      "cut_axis": 0,
+      "voxel_pct": 0.003572733918128655,
+      "dice": {
+        "sam2_small": 0.7166551803354009,
+        "sam_med3d": 0.19037205770690965,
+        "medical_sam2": 0.5470811898904049,
+        "samed2": 0.40262287044981004,
+        "gvt_v3": 0.9131588469424677
+      }
+    },
+    {
+      "dataset": "HipMRI",
+      "area": "Pelvis",
+      "label": "Bladder",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/O025_Week7_LFOV_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/HipMRI/testing/O025_Week7_LFOV_gt_1.nii.gz",
+      "cut_idx": 84,
+      "cut_axis": 0,
+      "voxel_pct": 0.0040874481201171875,
+      "dice": {
+        "sam2_small": 0.027329620485732332,
+        "sam_med3d": 0.7161775968022116,
+        "medical_sam2": 0.4643576637840786,
+        "samed2": 0.7671961398936358,
+        "gvt_v3": 0.9594112333594942
+      }
+    },
+    {
+      "dataset": "MSD_Hippocampus",
+      "area": "Brain",
+      "label": "Posterior Hippocampus",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_068_img_MRI.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_Hippocampus/testing/hippocampus_068_gt_MRI.nii.gz",
+      "cut_idx": 15,
+      "cut_axis": 0,
+      "voxel_pct": 0.02046188630490956,
+      "dice": {
+        "sam2_small": 0.6402231174465448,
+        "sam_med3d": 0.09423775400019632,
+        "medical_sam2": 0.006284367635506678,
+        "samed2": 0.6072931276297335,
+        "gvt_v3": 0.8231432088633566
+      }
+    },
+    {
+      "dataset": "SpineMR",
+      "area": "Spine",
+      "label": "Vertebrae",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case12_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case12_mod1_gt_.nii.gz",
+      "cut_idx": 5,
+      "cut_axis": 0,
+      "voxel_pct": 0.008783251549586776,
+      "dice": {
+        "sam2_small": 0.6920513579715216,
+        "sam_med3d": 0.14165173611458656,
+        "medical_sam2": 0.2959005991205029,
+        "samed2": 0.6592752248757077,
+        "gvt_v3": 0.861045725923623
+      }
+    },
+    {
+      "dataset": "crossmoda",
+      "area": "Head/Neck",
+      "label": "Vestibular Schwannoma",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ldn_40_ceT1_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ldn_40_ceT1_mod1_gt_.nii.gz",
+      "cut_idx": 5,
+      "cut_axis": 0,
+      "voxel_pct": 0.00058746337890625,
+      "dice": {
+        "sam2_small": 0.7098472880463402,
+        "sam_med3d": 0.48773006134969327,
+        "medical_sam2": 0.5125,
+        "samed2": 0.6754503898897554,
+        "gvt_v3": 0.841044776119403
+      }
+    },
+    {
+      "dataset": "MSD_BrainTumour",
+      "area": "Brain",
+      "label": "Edema",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_333_img_T1w.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_333_gt_T1w.nii.gz",
+      "cut_idx": 98,
+      "cut_axis": 2,
+      "voxel_pct": 0.003677755376344086,
+      "dice": {
+        "sam2_small": 0.5168138779773392,
+        "sam_med3d": 0.6156813830713002,
+        "medical_sam2": 0.06127042591130989,
+        "samed2": 0.5915888788517515,
+        "gvt_v3": 0.7387940878459881
+      }
+    },
+    {
+      "dataset": "ZIB_OAI",
+      "area": "Knee/MSK",
+      "label": "Bone(Tibia)",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9642550_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9642550_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_gt_1.nii.gz",
+      "cut_idx": 83,
+      "cut_axis": 2,
+      "voxel_pct": 0.05263053046332465,
+      "dice": {
+        "sam2_small": 0.8605117227460131,
+        "sam_med3d": 0.7646394973139423,
+        "medical_sam2": 0.3434880995861723,
+        "samed2": 0.8222082760388315,
+        "gvt_v3": 0.9790445196064014
+      }
+    },
+    {
+      "dataset": "ISLES2022_DWI",
+      "area": "Brain",
+      "label": "Ischemic Stroke",
+      "label_id": 8,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0130_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ISLES2022_DWI/testing/MR_ISLES2022_DWI_sub-strokecase0130_mod1_gt_.nii.gz",
+      "cut_idx": 7,
+      "cut_axis": 0,
+      "voxel_pct": 0.0007015306122448979,
+      "dice": {
+        "sam2_small": 0.680161943319838,
+        "sam_med3d": 0.021731077910853193,
+        "medical_sam2": 0.782608695652174,
+        "samed2": 0.5736434108527132,
+        "gvt_v3": 0.883248730964467
+      }
+    },
+    {
+      "dataset": "WMH_T1",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Singapore_95_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Singapore_95_mod1_gt_.nii.gz",
+      "cut_idx": 11,
+      "cut_axis": 0,
+      "voxel_pct": 0.0023883688038793104,
+      "dice": {
+        "sam2_small": 0.22129273325525625,
+        "sam_med3d": 0.02306344484739823,
+        "medical_sam2": 0.11824729891956783,
+        "samed2": 0.19836536337530372,
+        "gvt_v3": 0.6751374928882988
+      }
+    },
+    {
+      "dataset": "BraTS_T1",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-00288-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1/testing/MR_BraTS_T1_BraTS-GLI-00288-000_mod1_gt_.nii.gz",
+      "cut_idx": 16,
+      "cut_axis": 0,
+      "voxel_pct": 0.007589285714285714,
+      "dice": {
+        "sam2_small": 0.7215017064846416,
+        "sam_med3d": 0.6608349172181639,
+        "medical_sam2": 0.6166454288783949,
+        "samed2": 0.713782767971835,
+        "gvt_v3": 0.8059449249428373
+      }
+    },
+    {
+      "dataset": "ACDC",
+      "area": "Cardiac",
+      "label": "Left Ventricle",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient144_frame09_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/ACDC/testing/patient144_frame09_gt_1.nii.gz",
+      "cut_idx": 2,
+      "cut_axis": 2,
+      "voxel_pct": 0.009795286945093459,
+      "dice": {
+        "sam2_small": 0.7872576177285319,
+        "sam_med3d": 0.4560305439068661,
+        "medical_sam2": 0.7712526639829506,
+        "samed2": 0.6325635103926097,
+        "gvt_v3": 0.8704509283819629
+      }
+    },
+    {
+      "dataset": "Picai",
+      "area": "Prostate",
+      "label": "Prostate",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10144_1000146_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/Picai/testing/10144_1000146_gt_1.nii.gz",
+      "cut_idx": 10,
+      "cut_axis": 0,
+      "voxel_pct": 0.023732355827294684,
+      "dice": {
+        "sam2_small": 0.8390588589040067,
+        "sam_med3d": 0.21517627526937727,
+        "medical_sam2": 0.5996882444633982,
+        "samed2": 0.8766638445232381,
+        "gvt_v3": 0.949932728722344
+      }
+    },
+    {
+      "dataset": "OAIAKOA",
+      "area": "Knee/MSK",
+      "label": "Patella",
+      "label_id": 5,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_0_reorient_akoa_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/OAIAKOA/testing/9055361_0_reorient_akoa_gt_1.nii.gz",
+      "cut_idx": 84,
+      "cut_axis": 2,
+      "voxel_pct": 0.005666097005208333,
+      "dice": {
+        "sam2_small": 0.8620483130365343,
+        "sam_med3d": 0.8715722621114709,
+        "medical_sam2": 0.05179707852286168,
+        "samed2": 0.8328438482716183,
+        "gvt_v3": 0.9444296493564137
+      }
+    },
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Left Kidney",
+      "label_id": 3,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0538_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0538_mod1_gt_.nii.gz",
+      "cut_idx": 23,
+      "cut_axis": 0,
+      "voxel_pct": 0.0043013822115384615,
+      "dice": {
+        "sam2_small": 0.6772393363156242,
+        "sam_med3d": 0.851621964479884,
+        "medical_sam2": 0.5910207591205011,
+        "samed2": 0.8654191980558931,
+        "gvt_v3": 0.9313163660879825
+      }
+    },
+    {
+      "dataset": "BraTS_FLAIR",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "label_id": 1,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-00545-001_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_FLAIR/testing/MR_BraTS_FLAIR_BraTS-GLI-00545-001_mod1_gt_.nii.gz",
+      "cut_idx": 25,
+      "cut_axis": 0,
+      "voxel_pct": 0.02660823985042735,
+      "dice": {
+        "sam2_small": 0.8614149038378562,
+        "sam_med3d": 0.8511525557261033,
+        "medical_sam2": 0.8147353122030297,
+        "samed2": 0.8516802955798853,
+        "gvt_v3": 0.9270126179517385
+      }
+    },
+    {
+      "dataset": "MSK_T2",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Patella)",
+      "label_id": 6,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/503_Anon5_T2_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSK_T2/testing/503_Anon5_T2_gt_1.nii.gz",
+      "cut_idx": 85,
+      "cut_axis": 0,
+      "voxel_pct": 0.001412834429530582,
+      "dice": {
+        "sam2_small": 0.8419390581717452,
+        "sam_med3d": 0.0165695638568938,
+        "medical_sam2": 0.46025390625,
+        "samed2": 0.7126746084537703,
+        "gvt_v3": 0.8957107208437308
+      }
+    },
+    {
+      "dataset": "OAI_imorphics_dess_sag",
+      "area": "Knee/MSK",
+      "label": "2",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9993833_V00_DESS_SAG_LEFT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_dess_sag/testing/9993833_V00_DESS_SAG_LEFT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 45,
+      "cut_axis": 2,
+      "voxel_pct": 0.005595143636067708,
+      "dice": {
+        "sam2_small": 0.4902575303403465,
+        "sam_med3d": 0.0008033820424518828,
+        "medical_sam2": 0.0032053881110559517,
+        "samed2": 0.1196807233910702,
+        "gvt_v3": 0.8325285765167677
+      }
+    },
+    {
+      "dataset": "ZIB_OAI",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Femur)",
+      "label_id": 2,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9211751_00m_0.E.1_0.2.4__RAS_R_SAG_3D_DESS_WE_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9211751_00m_0.E.1_0.2.4__RAS_R_SAG_3D_DESS_WE_gt_1.nii.gz",
+      "cut_idx": 104,
+      "cut_axis": 2,
+      "voxel_pct": 0.007192823621961806,
+      "dice": {
+        "sam2_small": 0.546273476089438,
+        "sam_med3d": 0.0007350751383879401,
+        "medical_sam2": 0.026418236614407873,
+        "samed2": 0.21455473053954152,
+        "gvt_v3": 0.8655375127964642
+      }
+    },
+    {
+      "dataset": "WMH_FLAIR",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "label_id": 13,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Amsterdam_GE3T_134_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_FLAIR/testing/MR_WMH_FLAIR_Amsterdam_GE3T_134_mod1_gt_.nii.gz",
+      "cut_idx": 16,
+      "cut_axis": 0,
+      "voxel_pct": 0.001935638343663912,
+      "dice": {
+        "sam2_small": 0.35083948959032907,
+        "sam_med3d": 0.1543818920487522,
+        "medical_sam2": 0.4183588317107093,
+        "samed2": 0.5230400957510473,
+        "gvt_v3": 0.7450867052023121
+      }
+    },
+    {
+      "dataset": "totalseg_mr",
+      "area": "Whole body",
+      "label": "Total body MRI",
+      "label_id": 40,
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0060_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/totalseg_mr/testing/MR_totalseg_mr_s0060_mod1_gt_.nii.gz",
+      "cut_idx": 17,
+      "cut_axis": 0,
+      "voxel_pct": 0.031275580911075365,
+      "dice": {
+        "sam2_small": 0.6657679591993644,
+        "sam_med3d": 0.06300850469996577,
+        "medical_sam2": 0.6514099277557679,
+        "samed2": 0.5957217933059176,
+        "gvt_v3": 0.8803832428997409
+      }
+    }
+  ],
+  "failure": [
+    {
+      "dataset": "AMOSMR",
+      "area": "Abdominal",
+      "label": "Duodenum",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0582_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/AMOSMR/testing/MR_AMOSMR_amos_0582_mod1_gt_.nii.gz",
+      "cut_idx": 27,
+      "cut_axis": 1,
+      "voxel_pct": 0.0026,
+      "dice": {
+        "sam2_small": 0.155,
+        "baseline": 0.284,
+        "gvt_v1": 0.319,
+        "gvt_v2": 0.337,
+        "gvt_v3": 0.339,
+        "sam_med3d": 0.218,
+        "medical_sam2": 0.326,
+        "samed2": 0.372
+      },
+      "label_id": 13,
+      "existing": true
+    },
+    {
+      "dataset": "BraTS_T1CE",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00054-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00054-000_mod1_gt_.nii.gz",
+      "cut_idx": 28,
+      "cut_axis": 0,
+      "voxel_pct": 0.0115,
+      "dice": {
+        "sam2_small": 0.524,
+        "baseline": 0.53,
+        "gvt_v1": 0.541,
+        "gvt_v2": 0.527,
+        "gvt_v3": 0.544,
+        "sam_med3d": 0.484,
+        "medical_sam2": 0.5,
+        "samed2": 0.557
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "BraTS_T1CE",
+      "area": "Brain",
+      "label": "Brain Tumor",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00512-000_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/BraTS_T1CE/testing/MR_BraTS_T1CE_BraTS-GLI-00512-000_mod1_gt_.nii.gz",
+      "cut_idx": 23,
+      "cut_axis": 0,
+      "voxel_pct": 0.004,
+      "dice": {
+        "sam2_small": 0.332,
+        "baseline": 0.35,
+        "gvt_v1": 0.344,
+        "gvt_v2": 0.344,
+        "gvt_v3": 0.342,
+        "sam_med3d": 0.29,
+        "medical_sam2": 0.362,
+        "samed2": 0.237
+      },
+      "label_id": 1,
+      "existing": true
+    },
+    {
+      "dataset": "MSD_BrainTumour",
+      "area": "Brain",
+      "label": "Non-enhancing tumor",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_258_img_FLAIR.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/MSD_BrainTumour/testing/BRATS_258_gt_FLAIR.nii.gz",
+      "cut_idx": 123,
+      "cut_axis": 2,
+      "voxel_pct": 0.0002,
+      "dice": {
+        "sam2_small": 0.004,
+        "baseline": 0.014,
+        "gvt_v1": 0.05,
+        "gvt_v2": 0.039,
+        "gvt_v3": 0.014,
+        "sam_med3d": 0.026,
+        "medical_sam2": 0.019,
+        "samed2": 0.048
+      },
+      "label_id": 2,
+      "existing": true
+    },
+    {
+      "dataset": "OAI_imorphics_tse_sag",
+      "area": "Knee/MSK",
+      "label": "3",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9905863_V01_TSE_SAG_LEFT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9905863_V01_TSE_SAG_LEFT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 59,
+      "cut_axis": 2,
+      "voxel_pct": 0.0196,
+      "dice": {
+        "sam2_small": 0.486,
+        "baseline": 0.487,
+        "gvt_v1": 0.478,
+        "gvt_v2": 0.49,
+        "gvt_v3": 0.496,
+        "sam_med3d": 0.446,
+        "medical_sam2": 0.463,
+        "samed2": 0.534
+      },
+      "label_id": 3,
+      "existing": true
+    },
+    {
+      "dataset": "OAI_imorphics_tse_sag",
+      "area": "Knee/MSK",
+      "label": "2",
+      "img_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9965231_V01_TSE_SAG_LEFT_reorient_ITKResampleShape_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/Zeroshot3D/OAI_imorphics_tse_sag/testing/9965231_V01_TSE_SAG_LEFT_reorient_ITKResampleShape_gt_1.nii.gz",
+      "cut_idx": 68,
+      "cut_axis": 2,
+      "voxel_pct": 0.0042,
+      "dice": {
+        "sam2_small": 0.027,
+        "baseline": 0.037,
+        "gvt_v1": 0.045,
+        "gvt_v2": 0.069,
+        "gvt_v3": 0.038,
+        "sam_med3d": 0.031,
+        "medical_sam2": 0.012,
+        "samed2": 0.099
+      },
+      "label_id": 2,
+      "existing": true
+    },
+    {
+      "dataset": "SpineMR",
+      "area": "Spine",
+      "label": "Vertebrae",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case181_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/SpineMR/testing/MR_SpineMR_spine_case181_mod1_gt_.nii.gz",
+      "cut_idx": 7,
+      "cut_axis": 0,
+      "voxel_pct": 0.0013,
+      "dice": {
+        "sam2_small": 0.249,
+        "baseline": 0.361,
+        "gvt_v1": 0.444,
+        "gvt_v2": 0.335,
+        "gvt_v3": 0.371,
+        "sam_med3d": 0.143,
+        "medical_sam2": 0.201,
+        "samed2": 0.436
+      },
+      "label_id": 10,
+      "existing": true
+    },
+    {
+      "dataset": "WMH_T1",
+      "area": "Brain",
+      "label": "White Matter Hyperintensity",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Singapore_68_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/WMH_T1/testing/MR_WMH_T1_Singapore_68_mod1_gt_.nii.gz",
+      "cut_idx": 20,
+      "cut_axis": 0,
+      "voxel_pct": 0.009,
+      "dice": {
+        "sam2_small": 0.233,
+        "baseline": 0.352,
+        "gvt_v1": 0.266,
+        "gvt_v2": 0.354,
+        "gvt_v3": 0.382,
+        "sam_med3d": 0.132,
+        "medical_sam2": 0.236,
+        "samed2": 0.375
+      },
+      "label_id": 12,
+      "existing": true
+    },
+    {
+      "dataset": "ZIB_OAI",
+      "area": "Knee/MSK",
+      "label": "Cartilage(Tibia)",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9340139_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_img_1.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/ZIB_OAI/testing/9340139_00m_0.C.2_0.2.4__RAS_R_SAG_3D_DESS_WE_gt_1.nii.gz",
+      "cut_idx": 123,
+      "cut_axis": 2,
+      "voxel_pct": 0.0014,
+      "dice": {
+        "sam2_small": 0.136,
+        "baseline": 0.423,
+        "gvt_v1": 0.233,
+        "gvt_v2": 0.366,
+        "gvt_v3": 0.29,
+        "sam_med3d": 0.187,
+        "medical_sam2": 0.328,
+        "samed2": 0.332
+      },
+      "label_id": 4,
+      "existing": true
+    },
+    {
+      "dataset": "crossmoda",
+      "area": "Head/Neck",
+      "label": "Extra-meatal part of VS",
+      "img_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ukm_22_ceT1_mod1_img_.nii.gz",
+      "mask_path": "/scratch/user/s4670484/Datasets/SAMRI_datasets_3D/crossmoda/testing/MR_crossmoda_crossmoda2023_ukm_22_ceT1_mod1_gt_.nii.gz",
+      "cut_idx": 4,
+      "cut_axis": 0,
+      "voxel_pct": 0.0003,
+      "dice": {
+        "sam2_small": 0.207,
+        "baseline": 0.322,
+        "gvt_v1": 0.289,
+        "gvt_v2": 0.418,
+        "gvt_v3": 0.31,
+        "sam_med3d": 0.206,
+        "medical_sam2": 0.295,
+        "samed2": 0.286
+      },
+      "label_id": 5,
+      "existing": true
+    }
+  ],
+  "selection": {
+    "step": "candidates",
+    "rivals": [
+      "sam2_small",
+      "sam_med3d",
+      "medical_sam2",
+      "samed2"
+    ],
+    "tiers": [
+      [
+        "A",
+        0.7,
+        0.1
+      ],
+      [
+        "B",
+        0.6,
+        0.05
+      ],
+      [
+        "C",
+        0.5,
+        0.02
+      ]
+    ],
+    "test_targets": 3376,
+    "test_targets_samri3d_best": 2017
+  }
+}

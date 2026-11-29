@@ -5,8 +5,8 @@
 qualitative_study.py
 
 Generates the SAMRI-3D DICTA2026 qualitative overlay figures: for a fixed list of
-20 evaluation cases (15 showcase + 5 failure, defined in qualitative_samples.json),
-runs inference with a hardcoded candidate model set, renders GT/prediction contour
+evaluation cases (showcase + failure, listed in qualitative_samples.json; build the
+list with select_qualitative_samples.py), runs inference with a hardcoded candidate model set, renders GT/prediction contour
 overlays on the per-case cut slice, and assembles two figure grids.
 
 Candidate models (see MODEL_SPECS):
@@ -14,13 +14,14 @@ Candidate models (see MODEL_SPECS):
   - sam_med3d     SAM-Med3D                 \
   - medical_sam2  Medical-SAM2               } via comparison_test.py RUNNERS,
   - samed2        SAMed-2                   /  checkpoints under --weights-dir
+  - medsam2, slm_sam2   same route, but opt-in: only run when named in --models
   - baseline      SAMRI-3D (2D loss) (fine-tuned, no GVT/3D loss)
   - gvt_v1        SAMRI-3D (GVT-v1) (GVT encoder only)
   - gvt_v2        SAMRI-3D (GVT-v2) (+ GVTReconDecoder)
   - gvt_v3        SAMRI-3D (GVT-v3) (+ TSDFDecoder, ours/best)
 All SAMRI-3D variants (baseline, gvt_v1-3) are fine-tuned from the SAM2-Small backbone.
-Select/reorder columns with --models (default: all of the above, comparisons first,
-ending with gvt_v3).
+Select/reorder columns with --models (default: all of the above except the opt-in
+models, comparisons first, ending with gvt_v3).
 
 Reproduces the exact per-label cut-slice protocol from test_vis3d_multi.py
 (precompute_slice_features + predict_per_label_semantic) for the SAM2-native models
@@ -65,14 +66,19 @@ Inference runs once; every requested visualisation is then rendered from pred_vo
 into its own <output-dir>/visN_*/ folder, so you can compare and pick. Select with
 --vis-methods (default: all). All methods use matplotlib+skimage+scipy (no pyvista/VTK):
   vis1_cut_slice        single cut-slice overlay (+ combined showcase/failure grids)
-  vis2_triplanar        axial/coronal/sagittal through the GT centroid (spacing-correct)
+  vis2_triplanar        three orthogonal planes through the GT centroid (named from
+                        PLANE_NAMES; to scale only if the header kept its spacing)
   vis3_montage          through-plane multi-slice strip along the propagation axis
   vis4_mip              max-intensity projections from 3 axes
   vis5_surface          3D surface mesh: GT (translucent) vs prediction
-  vis6_surface_distance prediction surface colored by distance-to-GT (mm)
+  vis6_surface_distance prediction surface colored by distance-to-GT (mm, or voxels
+                        when the header has lost its spacing)
   vis7_error_volume     3D FP (orange) vs FN (purple) meshes
-  vis8_tsdf             triplanar TSDF grid: rows = axial/coronal/sagittal, columns =
+  vis8_tsdf             triplanar TSDF grid: rows = the three planes, columns =
                         GT TSDF + one predicted TSDF per selected model (mask-derived)
+  vis9_triplanar_tsdf   paper layout: vis2 overlays + GT TSDF + our TSDF in one figure
+  vis10_cut_slice_tsdf  the same on the cut slice (overlays and TSDF share one slice)
+Add --crop-mode square to make every 2D panel the same square.
 vis5-7 are 3D renders (slower, lower-fidelity than a dedicated renderer); empty/tiny
 masks are skipped gracefully per case.
 
@@ -192,12 +198,14 @@ DEFAULT_COMPARISON_DIR = str(_THIS_DIR / "comparison")
 # Models reused unchanged from comparison_test.py's RUNNERS registry. Each runner
 # auto-discovers its single checkpoint under <weights-dir>/<subfolder>/ (see
 # comparison_test._find_checkpoint), so no per-model ckpt default is needed here.
-COMPARISON_MODEL_KEYS = ["sam_med3d", "medical_sam2", "samed2"]
+COMPARISON_MODEL_KEYS = ["sam_med3d", "medical_sam2", "samed2", "medsam2", "slm_sam2"]
 # <weights-dir> subfolder name per comparison model (matches comparison_test.py's
 # run_* functions exactly, including the "medica_sam2" typo).
-COMPARISON_WEIGHTS_SUBFOLDER = {"sam_med3d": "sam_med3d", "medical_sam2": "medica_sam2", "samed2": "samed2"}
+COMPARISON_WEIGHTS_SUBFOLDER = {"sam_med3d": "sam_med3d", "medical_sam2": "medica_sam2", "samed2": "samed2",
+                                "medsam2": "MedSAM2", "slm_sam2": "slm_sam2"}
 # CLI arg name that overrides the auto-discovered checkpoint, per comparison model.
-COMPARISON_CKPT_OVERRIDE_ARG = {"medical_sam2": "medical_sam2_ckpt", "samed2": "samed2_ckpt"}
+COMPARISON_CKPT_OVERRIDE_ARG = {"medical_sam2": "medical_sam2_ckpt", "samed2": "samed2_ckpt",
+                                "slm_sam2": "slm_sam2_ckpt"}
 
 # kind="sam2": built via build_predictor()+run_sam2_model() (this file).
 # kind="comparison": dispatched straight to comparison_test.RUNNERS[key] (unchanged).
@@ -207,6 +215,8 @@ MODEL_SPECS = {
     "sam_med3d":    {"kind": "comparison", "title": "SAM-Med3D"},
     "medical_sam2": {"kind": "comparison", "title": "Medical-SAM2"},
     "samed2":       {"kind": "comparison", "title": "SAMed-2"},
+    "medsam2":      {"kind": "comparison", "title": "MedSAM2"},
+    "slm_sam2":     {"kind": "comparison", "title": "SLM-SAM2"},
     "baseline":     {"kind": "sam2", "title": "SAMRI-3D (2D loss)", "use_gvt": False,
                       "ckpt_arg": "baseline_ckpt"},
     "gvt_v1":       {"kind": "sam2", "title": "SAMRI-3D (GVT-v1)", "use_gvt": True,
@@ -217,8 +227,12 @@ MODEL_SPECS = {
                       "ckpt_arg": "gvt_v3_ckpt"},
 }
 DEFAULT_MODEL_ORDER = [
-    "sam2_small", "sam_med3d", "medical_sam2", "samed2", "baseline", "gvt_v1", "gvt_v2", "gvt_v3",
+    "sam2_small", "sam_med3d", "medical_sam2", "samed2", "medsam2", "slm_sam2",
+    "baseline", "gvt_v1", "gvt_v2", "gvt_v3",
 ]
+# Only run when named in --models (SLM-SAM2 has to be trained first).
+OPT_IN_MODEL_KEYS = ("medsam2", "slm_sam2")
+DEFAULT_RUN_MODELS = [k for k in DEFAULT_MODEL_ORDER if k not in OPT_IN_MODEL_KEYS]
 
 
 def order_model_keys(keys) -> List[str]:
@@ -411,8 +425,7 @@ def run_sam2_model(
 
 
 def run_comparison_model(model_key: str, case: Dict, label_id: int, spacing_zyx: Tuple, args) -> np.ndarray:
-    """Dispatch straight to comparison_test.py's RUNNERS — sam_med3d / medical_sam2 /
-    samed2 all share this (img_path, gt_path, label_id, img_zyx, gt_zyx, spacing_zyx,
+    """Dispatch straight to comparison_test.py's RUNNERS — all comparison models share this (img_path, gt_path, label_id, img_zyx, gt_zyx, spacing_zyx,
     weights_dir, device, comparison_dir, tmp_dir, **_) signature; each runner caches
     its own model across calls and auto-discovers its checkpoint under
     <weights-dir>/<subfolder>/ (see comparison_test._find_checkpoint).
@@ -426,6 +439,7 @@ def run_comparison_model(model_key: str, case: Dict, label_id: int, spacing_zyx:
         weights_dir=args.weights_dir, device=args.device,
         comparison_dir=args.comparison_dir, tmp_dir=args.tmp_dir,
         medical_sam2_ckpt=args.medical_sam2_ckpt, samed2_ckpt=args.samed2_ckpt,
+        slm_sam2_ckpt=args.slm_sam2_ckpt,
     )
     return pred.astype(bool)
 
@@ -477,6 +491,47 @@ def crop_bbox_from_mask(mask2d: np.ndarray, margin_frac: float = 0.2,
     return y0, y1, x0, x1
 
 
+# Zoom rule for every 2D panel, set from --crop-mode in main():
+#   "bbox"   = GT bounding box + 20% margin (panel shape follows the object)
+#   "square" = the same box with its short side extended to the long side
+CROP_OPTS = {"mode": "bbox"}
+
+
+def _fit_crop(crop: Tuple[int, int, int, int], shape: Tuple[int, int],
+              aspect: Optional[float] = None) -> Tuple[int, int, int, int]:
+    """Apply the --crop-mode zoom rule to a (y0, y1, x0, x1) crop.
+
+    In "square" mode the window is square on screen (`aspect` = drawn height of one
+    row / width of one column) and is shifted to stay inside the image. Only where
+    the image itself is smaller than the window does the crop run past its edges
+    (negative / too-large coords), which _crop_pad fills with background.
+    """
+    if CROP_OPTS["mode"] != "square":
+        return crop
+    y0, y1, x0, x1 = crop
+    a = aspect or 1.0
+    side = max((y1 - y0) * a, x1 - x0)
+
+    def grow(lo: int, hi: int, size: int, limit: int) -> Tuple[int, int]:
+        size = max(size, hi - lo)
+        if size > limit:
+            lo = -((size - limit) // 2)
+        else:
+            lo = min(max((lo + hi - size) // 2, 0), limit - size)
+        return lo, lo + size
+
+    return (*grow(y0, y1, int(round(side / a)), shape[0]),
+            *grow(x0, x1, int(round(side)), shape[1]))
+
+
+def _crop_pad(arr2d: np.ndarray, crop: Tuple[int, int, int, int]) -> np.ndarray:
+    """arr2d[y0:y1, x0:x1], zero-padded where the crop runs past the image edges."""
+    y0, y1, x0, x1 = crop
+    H, W = arr2d.shape
+    out = arr2d[max(y0, 0):min(y1, H), max(x0, 0):min(x1, W)]
+    return np.pad(out, ((max(-y0, 0), max(y1 - H, 0)), (max(-x0, 0), max(x1 - W, 0))))
+
+
 def _safe_contours(arr2d: np.ndarray):
     """find_contours that returns [] for sub-2x2 inputs instead of raising."""
     if arr2d.shape[0] < 2 or arr2d.shape[1] < 2:
@@ -494,6 +549,7 @@ TSDF_OPTS = {"tau": 32.0}
 # Concise column headers for the vis8 grid (full MODEL_SPECS titles are too wide).
 _TSDF_SHORT_LABEL = {"sam2_small": "SAM2-Small", "sam_med3d": "SAM-Med3D",
                      "medical_sam2": "Medical-SAM2", "samed2": "SAMed-2",
+                     "medsam2": "MedSAM2", "slm_sam2": "SLM-SAM2",
                      "baseline": "2D loss", "gvt_v1": "GVT-v1",
                      "gvt_v2": "GVT-v2", "gvt_v3": "GVT-v3"}
 
@@ -513,6 +569,16 @@ def _compute_tsdf(mask2d: np.ndarray, tau: float = 32.0) -> np.ndarray:
     else:
         sdf = np.full(m.shape, tau if m.all() else -tau, dtype=float)
     return np.clip(sdf, -tau, tau).astype(np.float32)
+
+
+def _tsdf_crop(mask2d: np.ndarray, crop: Tuple[int, int, int, int], tau: float) -> np.ndarray:
+    """TSDF of the whole slice, cropped. Any part of the crop outside the image counts
+    as background, so the field continues smoothly past the image edge."""
+    y0, y1, x0, x1 = crop
+    H, W = mask2d.shape
+    top, left = max(-y0, 0), max(-x0, 0)
+    padded = np.pad(mask2d, ((top, max(y1 - H, 0)), (left, max(x1 - W, 0))))
+    return _compute_tsdf(padded, tau)[y0 + top:y1 + top, x0 + left:x1 + left]
 
 
 def _add_bottom_legend(fig, entries) -> None:
@@ -537,33 +603,33 @@ def draw_panel(
     aspect: Optional[float] = None,
 ) -> None:
     y0, y1, x0, x1 = crop
-    ax.imshow(img2d_uint8[y0:y1, x0:x1], cmap="gray", interpolation="nearest")
+    ax.imshow(_crop_pad(img2d_uint8, crop), cmap="gray", interpolation="nearest")
     if aspect is not None:
         ax.set_aspect(aspect)
 
     # GT area shade — used for the combined "Input + GT" panel
     if gt2d is not None and gt_fill_alpha > 0:
-        gt_crop = gt2d[y0:y1, x0:x1]
+        gt_crop = _crop_pad(gt2d, crop)
         fill = np.zeros((*gt_crop.shape, 4))
         fill[gt_crop > 0] = (*GT_RGB, gt_fill_alpha)
         ax.imshow(fill, interpolation="nearest")
 
     if pred2d is not None and pred_fill_alpha > 0:
-        pred_crop = pred2d[y0:y1, x0:x1]
+        pred_crop = _crop_pad(pred2d, crop)
         fill = np.zeros((*pred_crop.shape, 4))
         fill[pred_crop > 0] = (*PRED_RGB, pred_fill_alpha)
         ax.imshow(fill, interpolation="nearest")
 
     if gt2d is not None and gt_contour:
-        for c in _safe_contours(gt2d[y0:y1, x0:x1]):
+        for c in _safe_contours(_crop_pad(gt2d, crop)):
             ax.plot(c[:, 1], c[:, 0], color=GT_COLOR, linewidth=2)
 
     if pred2d is not None:
-        for c in _safe_contours(pred2d[y0:y1, x0:x1]):
+        for c in _safe_contours(_crop_pad(pred2d, crop)):
             ax.plot(c[:, 1], c[:, 0], color=PRED_COLOR, linewidth=2)
 
-    ax.set_xlim(0, x1 - x0)
-    ax.set_ylim(y1 - y0, 0)
+    ax.set_xlim(-0.5, x1 - x0 - 0.5)  # imshow pixel edges; 0..w leaves a white strip
+    ax.set_ylim(y1 - y0 - 0.5, -0.5)
     ax.set_xticks([])
     ax.set_yticks([])
     for spine in ax.spines.values():
@@ -645,11 +711,16 @@ def load_case_from_volumes(case_dir: Path) -> Tuple[Dict, str, List[str]]:
 def process_case(case: Dict, model_keys: List[str], log=None) -> Dict:
     img_zyx, img_sitk = read_3d_image(case["img_path"])
     gt_zyx, _ = read_3d_image(case["mask_path"])
-    label_id = resolve_label_id(
-        gt_zyx, case["label"], case["dataset"],
-        cut_axis=case["cut_axis"], cut_idx=case["cut_idx"],
-        voxel_pct=case.get("voxel_pct"), log=log,
-    )
+    if case.get("label_id") is not None:  # written by select_qualitative_samples.py
+        label_id = int(case["label_id"])
+        if not (gt_zyx == label_id).any():
+            raise RuntimeError(f"label_id {label_id} is not in the mask")
+    else:
+        label_id = resolve_label_id(
+            gt_zyx, case["label"], case["dataset"],
+            cut_axis=case["cut_axis"], cut_idx=case["cut_idx"],
+            voxel_pct=case.get("voxel_pct"), log=log,
+        )
 
     spacing_xyz = img_sitk.GetSpacing()
     spacing_zyx = (float(spacing_xyz[2]), float(spacing_xyz[1]), float(spacing_xyz[0]))
@@ -693,8 +764,8 @@ def _draw_case_columns(axes_row, rec: Dict, model_keys: List[str], show_titles: 
     """
     columns = ["input_gt"] + model_keys
     full = rec["img_slice"].shape  # (H, W)
-    full_crop = (0, full[0], 0, full[1])
-    bbox_crop = crop_bbox_from_mask(rec["gt_slice"], margin_frac=0.2)
+    full_crop = _fit_crop((0, full[0], 0, full[1]), full)
+    bbox_crop = _fit_crop(crop_bbox_from_mask(rec["gt_slice"], margin_frac=0.2), full)
 
     for j, col in enumerate(columns):
         ax = axes_row[j]
@@ -710,7 +781,19 @@ def _draw_case_columns(axes_row, rec: Dict, model_keys: List[str], show_titles: 
                        pred2d=rec["pred_slices"].get(col), title=title)
 
 
+# At 300 dpi, matplotlib cannot save a PNG taller than about 90 rows (2^16 px limit).
+GRID_ROWS_PER_PAGE = 20
+
+
 def render_grid(records: List[Dict], model_keys: List[str], out_path_stem: Path, dpi: int) -> None:
+    """Multi-case overview; more than GRID_ROWS_PER_PAGE cases are split into _p01, _p02, ..."""
+    pages = [records[i:i + GRID_ROWS_PER_PAGE] for i in range(0, len(records), GRID_ROWS_PER_PAGE)]
+    for p, page in enumerate(pages, 1):
+        stem = out_path_stem if len(pages) == 1 else f"{out_path_stem}_p{p:02d}"
+        _render_grid_page(page, model_keys, stem, dpi)
+
+
+def _render_grid_page(records: List[Dict], model_keys: List[str], out_path_stem: Path, dpi: int) -> None:
     ncols = 1 + len(model_keys)  # "Input + GT" + one column per model
     nrows = len(records)
     fig, axes = plt.subplots(nrows, ncols, figsize=(ncols * 2.2, nrows * 2.4))
@@ -721,7 +804,7 @@ def render_grid(records: List[Dict], model_keys: List[str], out_path_stem: Path,
         case = rec["case"]
         _draw_case_columns(axes[i], rec, model_keys, show_titles=(i == 0))
         axes[i, 0].text(
-            -0.25, 0.5, f"{case['dataset']} — {case['label']}",
+            -0.25, 0.5, f"{case['dataset']}\n{case['label']}",
             transform=axes[i, 0].transAxes, ha="right", va="center",
             rotation=90, fontsize=LABEL_FONTSIZE, fontweight=FONT_WEIGHT,
         )
@@ -747,7 +830,38 @@ def render_single_case(rec: Dict, model_keys: List[str], out_path: Path, dpi: in
 # (one folder per method under <output-dir>; all driven from pred_volumes/, so
 #  inference runs once and every method is rendered from the saved .nii.gz)
 # ----------------------------
-PLANE_NAMES = {0: "Axial", 1: "Coronal", 2: "Sagittal"}
+# The images have lost their orientation (identity direction, spacing 1), so a plane
+# cannot be named from the array axis or the header. Names for array axes (0, 1, 2) are
+# listed per (dataset, cut_axis) and were set by looking at the images; cut_axis is part
+# of the key because some datasets store scans in more than one layout. Layouts not
+# listed here are drawn as "View 1/2/3" and reported in run_log.txt: look at the figure,
+# then add a line. Left out on purpose because scans of one layout differ in plane:
+# crossmoda (axial at etz/ldn, coronal at ukm).
+_ACS = ("Axial", "Coronal", "Sagittal")
+_SCA = ("Sagittal", "Coronal", "Axial")
+PLANE_NAMES = {
+    ("AMOSMR", 0): _ACS, ("AMOSMR", 1): _ACS, ("HipMRI", 0): _ACS,
+    ("BraTS_T1", 0): _ACS, ("BraTS_T1CE", 0): _ACS,
+    ("BraTS_FLAIR", 0): _ACS,      # not viewed: same source/layout as BraTS_T1
+    ("ISLES2022_DWI", 0): _ACS,
+    ("ISLES2022_ADC", 0): _ACS,    # not viewed: same source/layout as ISLES2022_DWI
+    ("WMH_FLAIR", 0): _ACS, ("WMH_T1", 0): _ACS,
+    ("PROMISE", 0): _ACS, ("Picai", 0): _ACS, ("ProstateT2", 0): _ACS,
+    ("ZIB_OAI", 2): _ACS, ("OAI_imorphics_dess_sag", 2): _ACS,
+    ("OAI_imorphics_flash_cor", 2): _ACS, ("OAI_imorphics_tse_sag", 2): _ACS,
+    ("MSD_BrainTumour", 2): _SCA, ("MSD_Prostate", 2): _SCA,
+    ("MSK_PD", 0): _SCA, ("MSK_FLASH", 1): _SCA,
+    ("MSD_Heart", 2): ("Coronal", "Axial", "Sagittal"),
+    ("MSK_shoulder", 0): ("Coronal", "Axial", "Sagittal"),
+    ("SpineMR", 0): ("Sagittal", "Axial", "Coronal"),
+    ("CervicalCancer", 0): ("Sagittal", "Axial", "Coronal"),
+    ("ACDC", 2): ("Long-axis 1", "Long-axis 2", "Short-axis"),
+}
+
+
+def _plane_name(V: Dict, axis: int) -> str:
+    names = PLANE_NAMES.get((V["case"]["dataset"], V["cut_axis"]))
+    return names[axis] if names else f"View {axis + 1}"
 
 
 def load_case_volumes(case_dir: Path, model_keys: List[str]) -> Optional[Dict]:
@@ -803,13 +917,16 @@ def _model_title(V: Dict, key: str, show: bool, with_dice: bool = True) -> Optio
 
 
 def _slice_row(axes_row, V: Dict, model_keys: List[str], axis: int, idx: int,
-               show_titles: bool, crop_models: bool = True, label_suffix: str = "") -> None:
-    """Draw one row: Input+GT (full) then each model (cropped) for slice `idx` along `axis`."""
+               show_titles: bool, crop_models: bool = True,
+               label_suffix: str = "") -> Tuple[Tuple[int, int, int, int], float]:
+    """Draw one row: Input+GT (full) then each model (cropped) for slice `idx` along `axis`.
+    Returns the (crop, aspect) used for the model panels."""
     img2d = normalize_to_uint8(np.take(V["img"], idx, axis=axis))
     gt2d = np.take(V["gt"], idx, axis=axis)
     asp = _plane_aspect(V["spacing_zyx"], axis)
-    full = (0, img2d.shape[0], 0, img2d.shape[1])
-    bbox = crop_bbox_from_mask(gt2d) if (crop_models and gt2d.any()) else full
+    full = _fit_crop((0, img2d.shape[0], 0, img2d.shape[1]), img2d.shape, asp)
+    bbox = (_fit_crop(crop_bbox_from_mask(gt2d), img2d.shape, asp)
+            if (crop_models and gt2d.any()) else full)
     cols = ["input_gt"] + model_keys
     for j, c in enumerate(cols):
         ax = axes_row[j]
@@ -820,6 +937,7 @@ def _slice_row(axes_row, V: Dict, model_keys: List[str], axis: int, idx: int,
             pr = np.take(V["preds"][c], idx, axis=axis) if c in V["preds"] else None
             draw_panel(ax, img2d, bbox, gt2d=gt2d, pred2d=pr,
                        title=_model_title(V, c, show_titles), aspect=asp)
+    return bbox, asp
 
 
 def vis_cut_slice(out_path: Path, V: Dict, model_keys: List[str], dpi: int) -> None:
@@ -839,7 +957,7 @@ def vis_triplanar(out_path: Path, V: Dict, model_keys: List[str], dpi: int) -> N
     fig, axes = plt.subplots(3, ncols, figsize=(ncols * 2.2, 3 * 2.4))
     for r, axis in enumerate((0, 1, 2)):
         _slice_row(axes[r], V, model_keys, axis, centers[axis], show_titles=(r == 0))
-        _row_label(axes[r, 0], PLANE_NAMES[axis])
+        _row_label(axes[r, 0], _plane_name(V, axis))
     fig.tight_layout()
     _add_bottom_legend(fig, GT_PRED_LEGEND)
     fig.savefig(out_path, dpi=dpi, bbox_inches="tight")
@@ -860,7 +978,7 @@ def vis_montage(out_path: Path, V: Dict, model_keys: List[str], dpi: int, k: int
         axes = axes[None, :]
     for r, idx in enumerate(sel):
         _slice_row(axes[r], V, model_keys, axis, idx, show_titles=(r == 0))
-        _row_label(axes[r, 0], f"{PLANE_NAMES[axis][:3]} {idx}")
+        _row_label(axes[r, 0], f"{_plane_name(V, axis)} #{idx}")
     fig.tight_layout()
     _add_bottom_legend(fig, GT_PRED_LEGEND)
     fig.savefig(out_path, dpi=dpi, bbox_inches="tight")
@@ -875,7 +993,7 @@ def vis_mip(out_path: Path, V: Dict, model_keys: List[str], dpi: int) -> None:
         img2d = normalize_to_uint8(V["img"].max(axis=axis))
         gt2d = V["gt"].any(axis=axis)
         asp = _plane_aspect(V["spacing_zyx"], axis)
-        full = (0, img2d.shape[0], 0, img2d.shape[1])
+        full = _fit_crop((0, img2d.shape[0], 0, img2d.shape[1]), img2d.shape, asp)
         for j, c in enumerate(cols):
             ax = axes[r, j]
             show = (r == 0)
@@ -886,7 +1004,7 @@ def vis_mip(out_path: Path, V: Dict, model_keys: List[str], dpi: int) -> None:
                 pr = V["preds"][c].any(axis=axis) if c in V["preds"] else None
                 draw_panel(ax, img2d, full, gt2d=gt2d, pred2d=pr,
                            title=_model_title(V, c, show), aspect=asp)
-        _row_label(axes[r, 0], f"{PLANE_NAMES[axis]} MIP")
+        _row_label(axes[r, 0], f"{_plane_name(V, axis)} MIP")
     fig.tight_layout()
     _add_bottom_legend(fig, GT_PRED_LEGEND)
     fig.savefig(out_path, dpi=dpi, bbox_inches="tight")
@@ -999,7 +1117,9 @@ def vis_surface_distance(out_path: Path, V: Dict, model_keys: List[str], dpi: in
 
     sp = np.asarray(V["spacing_zyx"], dtype=np.float32)
     gt = V["gt"]
-    # Unsigned physical distance to the GT surface (mm).
+    # Unsigned distance to the GT surface, in mm only if the header kept its spacing
+    # (spacing 1x1x1 = lost header = voxels).
+    unit = "voxels" if np.allclose(sp, 1.0) else "mm"
     dist = np.minimum(distance_transform_edt(~gt, sampling=sp),
                       distance_transform_edt(gt, sampling=sp))
     norm = Normalize(vmin=0.0, vmax=vmax_mm)
@@ -1026,7 +1146,7 @@ def vis_surface_distance(out_path: Path, V: Dict, model_keys: List[str], dpi: in
     sm = cm.ScalarMappable(norm=norm, cmap=cmap)
     sm.set_array([])
     cbar = fig.colorbar(sm, ax=fig.axes, fraction=0.015, pad=0.01)
-    cbar.set_label("dist to GT surface (mm)", fontsize=LABEL_FONTSIZE, fontweight=FONT_WEIGHT)
+    cbar.set_label(f"dist to GT surface ({unit})", fontsize=LABEL_FONTSIZE, fontweight=FONT_WEIGHT)
     cbar.ax.tick_params(labelsize=LABEL_FONTSIZE - 2)
     fig.savefig(out_path, dpi=dpi, bbox_inches="tight")
     plt.close(fig)
@@ -1108,8 +1228,8 @@ def vis_tsdf(out_path: Path, V: Dict, model_keys: List[str], dpi: int) -> None:
         gt2d = np.take(V["gt"], idx, axis=axis)
         asp = _plane_aspect(V["spacing_zyx"], axis)
         full = (0, gt2d.shape[0], 0, gt2d.shape[1])
-        y0, y1, x0, x1 = crop_bbox_from_mask(gt2d) if gt2d.any() else full
-        gt_t = _compute_tsdf(gt2d, tau)[y0:y1, x0:x1]
+        crop = _fit_crop(crop_bbox_from_mask(gt2d) if gt2d.any() else full, gt2d.shape, asp)
+        gt_t = _tsdf_crop(gt2d, crop, tau)
 
         for j, c in enumerate(columns):
             ax = axes[r, j]
@@ -1118,10 +1238,10 @@ def vis_tsdf(out_path: Path, V: Dict, model_keys: List[str], dpi: int) -> None:
                 _tsdf_panel(ax, gt_t, tsdf_norm, "GT TSDF" if show else "", asp)
             else:
                 pr2d = np.take(V["preds"][c], idx, axis=axis) if c in V["preds"] else np.zeros_like(gt2d)
-                pr_t = _compute_tsdf(pr2d, tau)[y0:y1, x0:x1]
+                pr_t = _tsdf_crop(pr2d, crop, tau)
                 _tsdf_panel(ax, pr_t, tsdf_norm,
                             _short_model_label(c) if show else "", asp)
-        _row_label(axes[r, 0], PLANE_NAMES[axis])
+        _row_label(axes[r, 0], _plane_name(V, axis))
 
     sm = ScalarMappable(norm=tsdf_norm, cmap=TSDF_CMAP)
     sm.set_array([])
@@ -1129,6 +1249,49 @@ def vis_tsdf(out_path: Path, V: Dict, model_keys: List[str], dpi: int) -> None:
                  label="signed distance (px)")
     fig.savefig(out_path, dpi=dpi, bbox_inches="tight")
     plt.close(fig)
+
+
+def _render_overlay_tsdf(out_path: Path, V: Dict, model_keys: List[str], dpi: int,
+                         planes: List[Tuple[int, int, Optional[str]]]) -> None:
+    """Paper layout, one row per (axis, slice index, row label): Input+GT | one overlay
+    per model | GT TSDF | TSDF of our prediction. Every panel of a row shows the same
+    slice, and the overlay and TSDF panels share one crop. TSDFs are computed from the
+    masks (as in vis8), not predicted by the training-only TSDF decoder."""
+    from matplotlib.cm import ScalarMappable
+    from matplotlib.colors import Normalize
+
+    tau = float(TSDF_OPTS["tau"])
+    norm = Normalize(vmin=-tau, vmax=tau)
+    ours = "gvt_v3" if "gvt_v3" in model_keys else model_keys[-1]
+    ncols = len(model_keys) + 3
+    fig, axes = plt.subplots(len(planes), ncols, squeeze=False, layout="constrained",
+                             figsize=(ncols * 2.4, len(planes) * 2.4 + 0.5))
+    for r, (axis, idx, label) in enumerate(planes):
+        show = (r == 0)
+        crop, asp = _slice_row(axes[r, :-2], V, model_keys, axis, idx, show_titles=show)
+        gt2d = np.take(V["gt"], idx, axis=axis)
+        pr2d = np.take(V["preds"][ours], idx, axis=axis) if ours in V["preds"] else np.zeros_like(gt2d)
+        _tsdf_panel(axes[r, -2], _tsdf_crop(gt2d, crop, tau), norm, "GT TSDF" if show else "", asp)
+        _tsdf_panel(axes[r, -1], _tsdf_crop(pr2d, crop, tau), norm,
+                    f"{MODEL_SPECS[ours]['title']}\nTSDF" if show else "", asp)
+        if label:
+            _row_label(axes[r, 0], label)
+    sm = ScalarMappable(norm=norm, cmap=TSDF_CMAP)
+    sm.set_array([])
+    fig.colorbar(sm, ax=axes[:, -1].tolist(), label="signed distance (px)")
+    _add_bottom_legend(fig, GT_PRED_LEGEND)
+    fig.savefig(out_path, dpi=dpi, bbox_inches="tight")
+    plt.close(fig)
+
+
+def vis_triplanar_tsdf(out_path: Path, V: Dict, model_keys: List[str], dpi: int) -> None:
+    centers = _gt_centroid(V["gt"])
+    _render_overlay_tsdf(out_path, V, model_keys, dpi,
+                         [(a, centers[a], _plane_name(V, a)) for a in (0, 1, 2)])
+
+
+def vis_cut_slice_tsdf(out_path: Path, V: Dict, model_keys: List[str], dpi: int) -> None:
+    _render_overlay_tsdf(out_path, V, model_keys, dpi, [(V["cut_axis"], V["cut_idx"], None)])
 
 
 # Ordered registry: folder name -> renderer. "visN_" prefix preserves a stable order.
@@ -1141,6 +1304,8 @@ VIS_METHODS: "Dict[str, Callable]" = {
     "vis6_surface_distance": vis_surface_distance,
     "vis7_error_volume": vis_error_volume,
     "vis8_tsdf": vis_tsdf,
+    "vis9_triplanar_tsdf": vis_triplanar_tsdf,
+    "vis10_cut_slice_tsdf": vis_cut_slice_tsdf,
 }
 VIS_NUM_TO_FOLDER = {f"vis{i + 1}": name for i, name in enumerate(VIS_METHODS)}
 
@@ -1159,9 +1324,11 @@ def resolve_vis_methods(tokens: List[str]) -> List[str]:
 
 def generate_visualisations(pred_volumes_dir: Path, out_dir: Path,
                             records_by_group: Dict[str, List[Dict]], model_keys: List[str],
-                            method_folders: List[str], dpi: int, log) -> None:
+                            method_folders: List[str], dpi: int, log,
+                            keep_uids: Optional[set] = None) -> None:
     """Render every requested method into out_dir/<folder>/, loading each case's
-    volumes from pred_volumes/ once and feeding all enabled per-case renderers."""
+    volumes from pred_volumes/ once and feeding all enabled per-case renderers.
+    keep_uids (from --samples-json) limits which case folders are drawn."""
     for folder in method_folders:
         (out_dir / folder).mkdir(parents=True, exist_ok=True)
 
@@ -1174,18 +1341,26 @@ def generate_visualisations(pred_volumes_dir: Path, out_dir: Path,
         except Exception as e:
             log(f"[WARN] vis1 grid rendering failed: {e}")
 
-    case_dirs = sorted(p for p in Path(pred_volumes_dir).iterdir() if p.is_dir())
+    case_dirs = sorted(p for p in Path(pred_volumes_dir).iterdir()
+                       if p.is_dir() and (keep_uids is None or p.name in keep_uids))
+    unnamed = set()
     log(f"\nRendering {len(method_folders)} visualisation method(s) for {len(case_dirs)} "
         f"case(s): {method_folders}")
     for cd in case_dirs:
         V = load_case_volumes(cd, model_keys)
         if V is None:
             continue
+        layout = (V["case"]["dataset"], V["cut_axis"])
+        if layout not in PLANE_NAMES:
+            unnamed.add(layout)
         for folder in method_folders:
             try:
                 VIS_METHODS[folder](out_dir / folder / f"{cd.name}.png", V, model_keys, dpi)
             except Exception as e:
                 log(f"[WARN] {folder} failed for {cd.name}: {e}")
+    if unnamed:
+        log(f"[PLANES] drawn as 'View 1/2/3' because (dataset, cut_axis) is not in "
+            f"PLANE_NAMES: {sorted(unnamed)}")
 
 
 # ----------------------------
@@ -1194,7 +1369,8 @@ def generate_visualisations(pred_volumes_dir: Path, out_dir: Path,
 def parse_args():
     p = argparse.ArgumentParser(description="SAMRI-3D qualitative overlay figure generator")
     p.add_argument("--samples-json", default=None,
-                    help="Path to qualitative_samples.json. Required unless --from-volumes is set.")
+                    help="Path to qualitative_samples.json. Required unless --from-volumes is set; "
+                         "with --from-volumes it limits drawing to the cases it lists.")
     p.add_argument("--output-dir", default="outputs/qualitative")
     p.add_argument("--device", default="cuda")
     p.add_argument("--prompt-mode", choices=["box", "mask"], default="box")
@@ -1205,13 +1381,19 @@ def parse_args():
                     help="Which visualisation method(s) to render, each into its own "
                          "<output-dir>/visN_* folder. 'all' (default) renders every method; "
                          "or pass e.g. vis1 vis2 vis5. vis5-7 are 3D renders (slower); "
-                         "vis8 is the triplanar GT/pred TSDF grid.")
+                         "vis8 is the triplanar GT/pred TSDF grid; vis9/vis10 are the paper "
+                         "layouts (overlays + TSDF, triplanar / cut slice).")
+    p.add_argument("--crop-mode", choices=["bbox", "square"], default="bbox",
+                    help="Zoom rule for the 2D panels. bbox (default): GT bounding box + 20%% "
+                         "margin. square: the same box with its short side extended to the long "
+                         "side, so every panel is the same square.")
     p.add_argument("--tsdf-tau", type=float, default=32.0,
                     help="TSDF truncation radius in pixels for vis8 (default: 32).")
 
-    p.add_argument("--models", nargs="+", default=DEFAULT_MODEL_ORDER, choices=list(MODEL_SPECS),
-                    help="Which model columns to run, in order (default: all candidates, "
-                         "comparisons first, ending with gvt_v3).")
+    p.add_argument("--models", nargs="+", default=None, choices=list(MODEL_SPECS),
+                    help="Which model columns to run, in order (default: all except the opt-in "
+                         "medsam2 / slm_sam2). With --from-volumes: which saved models to draw "
+                         "(default: every saved model).")
 
     p.add_argument("--sam2-config", default=DEFAULT_BASE_SAM2_CONFIG,
                     help="Config shared by all SAM2-native models (all fine-tuned from "
@@ -1227,6 +1409,7 @@ def parse_args():
                          "medica_sam2 / samed2 (see comparison_test.py docstring).")
     p.add_argument("--medical-sam2-ckpt", default=None, help="Override <weights-dir>/medica_sam2/.")
     p.add_argument("--samed2-ckpt", default=None, help="Override <weights-dir>/samed2/.")
+    p.add_argument("--slm-sam2-ckpt", default=None, help="Override <weights-dir>/slm_sam2/.")
     p.add_argument("--comparison-dir", default=DEFAULT_COMPARISON_DIR)
     p.add_argument("--tmp-dir", default=str(Path(tempfile.gettempdir()) / "samri2_qualitative"))
 
@@ -1260,7 +1443,7 @@ def run_inference_pipeline(args, log) -> Tuple[Dict[str, List[Dict]], List[str]]
     save_volumes = not args.no_save_pred_volumes
     pred_volumes_dir = pred_volumes_dir_for(args)
 
-    model_keys = list(args.models)
+    model_keys = list(args.models or DEFAULT_RUN_MODELS)
     if any(MODEL_SPECS[k]["kind"] == "comparison" for k in model_keys):
         try:
             import comparison_test  # noqa: F401  (import-only sanity check)
@@ -1410,16 +1593,31 @@ def run_inference_pipeline(args, log) -> Tuple[Dict[str, List[Dict]], List[str]]
     return records_by_group, model_keys
 
 
-def run_from_volumes_pipeline(pred_volumes_dir: Path, log) -> Tuple[Dict[str, List[Dict]], List[str]]:
+def load_sample_uids(samples_json: Optional[str]) -> Optional[set]:
+    """Case-folder names listed in --samples-json, or None (= no restriction)."""
+    if not samples_json:
+        return None
+    with open(samples_json) as f:
+        samples = json.load(f)
+    return {case_uid(c) for c in samples["best"] + samples["failure"]}
+
+
+def run_from_volumes_pipeline(pred_volumes_dir: Path, log,
+                              keep_uids: Optional[set] = None) -> Tuple[Dict[str, List[Dict]], List[str]]:
     pred_volumes_dir = Path(pred_volumes_dir)
     log(f"Rebuilding figures from saved volumes in: {pred_volumes_dir}")
+    if keep_uids is not None:
+        missing = sorted(u for u in keep_uids if not (pred_volumes_dir / u / "case_meta.json").exists())
+        log(f"  Drawing only the {len(keep_uids)} cases in --samples-json ({len(missing)} have no saved volumes)")
+        for u in missing:
+            log(f"  [WARN] no saved volumes for {u}")
 
     records_by_group: Dict[str, List[Dict]] = {"showcase": [], "failure": []}
     all_keys: List[str] = []
     found_any = False
     for case_dir in sorted(p for p in pred_volumes_dir.iterdir() if p.is_dir()):
         meta_path = case_dir / "case_meta.json"
-        if not meta_path.exists():
+        if not meta_path.exists() or (keep_uids is not None and case_dir.name not in keep_uids):
             continue
         try:
             rec, group, mk = load_case_from_volumes(case_dir)
@@ -1453,12 +1651,15 @@ def main():
         print(msg)
         log_lines.append(msg)
 
+    CROP_OPTS["mode"] = args.crop_mode
+    keep_uids = load_sample_uids(args.samples_json)
+
     if args.from_volumes:
-        records_by_group, model_keys = run_from_volumes_pipeline(Path(args.from_volumes), log)
+        records_by_group, model_keys = run_from_volumes_pipeline(Path(args.from_volumes), log, keep_uids)
         # In --from-volumes mode, --models doubles as a render filter: keep only the
         # requested models (intersected with what's actually saved), in canonical order.
-        # Default --models is the full set, so by default everything available renders.
-        requested = set(args.models)
+        # Without --models, everything available renders.
+        requested = set(args.models or MODEL_SPECS)
         selected = [m for m in model_keys if m in requested]
         if selected and selected != model_keys:
             log(f"  Restricting render to --models subset: {selected}")
@@ -1473,7 +1674,8 @@ def main():
         # were saved and we're about to render, reload the full merged set from disk.
         if not args.skip_figures and not args.no_save_pred_volumes:
             log("\nReloading all accumulated models from pred_volumes/ for cumulative figures...")
-            records_by_group, model_keys = run_from_volumes_pipeline(pred_volumes_dir_for(args), log)
+            records_by_group, model_keys = run_from_volumes_pipeline(
+                pred_volumes_dir_for(args), log, keep_uids)
 
     pvd = Path(args.from_volumes) if args.from_volumes else pred_volumes_dir_for(args)
     volumes_available = bool(args.from_volumes) or not args.no_save_pred_volumes
@@ -1487,8 +1689,11 @@ def main():
     else:
         TSDF_OPTS["tau"] = float(args.tsdf_tau)
         methods = resolve_vis_methods(args.vis_methods)
+        # As in the paper: "SAMRI-3D (ours)" when GVT-v3 is the only SAMRI-3D column.
+        if not {"baseline", "gvt_v1", "gvt_v2"} & set(model_keys):
+            MODEL_SPECS["gvt_v3"]["title"] = "SAMRI-3D (ours)"
         generate_visualisations(pvd, out_dir, records_by_group, model_keys, methods,
-                                dpi=args.dpi, log=log)
+                                dpi=args.dpi, log=log, keep_uids=keep_uids)
 
     # Verification table
     log("\n" + "=" * 70)
