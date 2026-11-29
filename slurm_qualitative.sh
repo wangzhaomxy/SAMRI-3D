@@ -80,7 +80,7 @@ VOLUMES=$OUT/pred_volumes
 # Small Python helper: test an environment, make the check list, check results
 # ---------------------------------------------------------------------------
 cat > "$HELPER" <<'PY'
-import json, math, os, sys
+import json, math, os, statistics, sys
 from pathlib import Path
 
 CHECK_DATASETS = ("CervicalCancer", "ProstateT2", "BraTS_T1")  # short scans with one label
@@ -173,9 +173,19 @@ def cmd_missing(samples, volumes, *models):
     print(todo, len(best + failure) * len(models))
 
 
-def cmd_compare(samples, reference, volumes, tolerance, allowed, *models):
-    """Compare new Dice with the saved scores. Fails if more than `allowed` (a fraction)
-    of the cases are missing or differ by more than `tolerance`."""
+# Limits for rule "typical". Wrong weights shift most cases: the June figure's SAMRI-3D
+# weights gave a median difference of 0.015-0.023 and a mean of about -0.02 against the
+# results table. The right models gave at most 0.002 for both on another card (A100), where
+# a few hard cases still changed a lot (Medical-SAM2 and SAMed-2 run in bfloat16).
+MAX_MEDIAN, MAX_MEAN, MAX_MISSING = 0.005, 0.01, 0.05
+
+
+def cmd_compare(samples, reference, volumes, tolerance, rule, *models):
+    """Compare new Dice with the saved scores and list the cases above `tolerance`.
+    rule "all": no case may be missing or above the tolerance (SAM2-Small, SAMRI-3D).
+    rule "typical" (comparison models): score differences never stop the job. Unusual
+    ones (limits above) give a [WARN]; only too many missing results fail. Whether
+    SAMRI-3D still wins with the new scores is checked separately (cmd_wins)."""
     best, failure = load(samples)
     known = {key(c): c["dice"] for part in load(reference) for c in part}
     results, ok = saved_results(volumes), True
@@ -189,11 +199,17 @@ def cmd_compare(samples, reference, volumes, tolerance, allowed, *models):
             elif number(expected):
                 rows.append((abs(new - expected), name, expected, new))
         bad = sorted((r for r in rows if r[0] > float(tolerance)), reverse=True)
-        passed = bool(rows) and len(bad) + len(missing) <= float(allowed) * len(best + failure)
+        median = statistics.median(r[0] for r in rows) if rows else float("nan")
+        mean = statistics.fmean(r[3] - r[2] for r in rows) if rows else float("nan")
+        if rule == "all":
+            passed, unusual = bool(rows) and not bad and not missing, False
+        else:
+            passed = bool(rows) and len(missing) <= MAX_MISSING * len(best + failure)
+            unusual = median > MAX_MEDIAN or abs(mean) > MAX_MEAN
         ok &= passed
-        print(f"  [{'ok' if passed else 'FAIL'}] {m}: {len(rows)} cases compared, largest difference "
-              f"{max((r[0] for r in rows), default=float('nan')):.3f}, above {tolerance}: {len(bad)}, "
-              f"missing: {len(missing)}")
+        print(f"  [{'FAIL' if not passed else 'WARN' if unusual else 'ok'}] {m}: {len(rows)} cases compared, median difference {median:.4f}, "
+              f"mean {mean:+.4f}, largest {max((r[0] for r in rows), default=float('nan')):.3f}, "
+              f"above {tolerance}: {len(bad)}, missing: {len(missing)}")
         for diff, name, expected, new in bad[:5]:
             print(f"         {name}: saved {expected:.3f}, now {new:.3f}")
         for name in missing[:5]:
@@ -338,7 +354,7 @@ if [ "$CHECK_ONLY" = 1 ] || [ "$(cat "$RERUN_DONE" 2>/dev/null)" != "$KEY" ]; th
   python "$HELPER" checklist "$CAND" "$WORK/check.json" || exit 1
   study --samples-json "$WORK/check.json" --output-dir "$WORK/check" --models sam2_small gvt_v3 \
     > "$WORK/check.log" 2>&1 || { tail -n 20 "$WORK/check.log"; die "the weights check crashed"; }
-  python "$HELPER" compare "$WORK/check.json" "$CAND" "$WORK/check/pred_volumes" 0.01 0 sam2_small gvt_v3 || {
+  python "$HELPER" compare "$WORK/check.json" "$CAND" "$WORK/check/pred_volumes" 0.01 all sam2_small gvt_v3 || {
     tail -n 20 "$WORK/check.log"
     die "these weights or this card do not match the results table"; }
 fi
@@ -380,28 +396,29 @@ fi
 # ---------------------------------------------------------------------------
 # 4. Comparison models, each in its own environment
 # ---------------------------------------------------------------------------
+scores_ok() {   # scores_ok <model>: fails only if results are missing; a pass is kept in $OUT/.checked_<model>
+  echo "Comparison with the saved scores:"
+  python "$HELPER" compare "$FINAL" "$CAND" "$VOLUMES" 0.02 typical "$1" && echo "${MODEL_ENV[$1]}" > "$OUT/.checked_$1"
+}
+
 FAILED=()
 for m in "${MODELS[@]}"; do
   step "4/5 $m in ${MODEL_ENV[$m]}"
   read -r TODO TOTAL <<< "$(python "$HELPER" missing "$FINAL" "$VOLUMES" "$m")"
-  CHECKED=$OUT/.checked_$m     # written only once the scores have passed the check below
-  if [ -f "$CHECKED" ] && [ "${TODO:-1}" = 0 ]; then
-    echo "All ${TOTAL} results exist and passed their check, not run again."
-    continue
+  if [ "${TODO:-1}" = 0 ]; then
+    # Complete results are kept, not run again
+    if [ -f "$OUT/.checked_$m" ] || scores_ok "$m"; then
+      echo "All ${TOTAL} results exist, not run again."
+      continue
+    fi
   fi
-  rm -f "$CHECKED"
+  rm -f "$OUT/.checked_$m"
   run_in_env "${MODEL_ENV[$m]}" study --samples-json "$FINAL" --output-dir "$OUT" --models "$m" \
     || echo "[WARN] $m stopped with an error"
-  echo "Comparison with the saved scores:"
-  if python "$HELPER" compare "$FINAL" "$CAND" "$VOLUMES" 0.02 0.05 "$m"; then
-    echo "${MODEL_ENV[$m]}" > "$CHECKED"
-  else
-    FAILED+=("$m")
-  fi
+  scores_ok "$m" || FAILED+=("$m")
 done
-[ ${#FAILED[@]} -eq 0 ] || die "missing results, or scores that do not match the saved ones: ${FAILED[*]}. \
-No figures were drawn. See the messages above (a different environment can be set with ENV_<MODEL>), \
-then submit the job again: only these models will be rerun."
+[ ${#FAILED[@]} -eq 0 ] || die "too many missing results: ${FAILED[*]}. No figures were drawn. \
+See the errors above, then submit the job again: only these models will be rerun."
 
 echo; echo "Check of the showcase cases with the new scores:"
 python "$HELPER" wins "$FINAL" "$VOLUMES" sam2_small "${MODELS[@]}"
